@@ -1,0 +1,3993 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Nguyễn Minh Anh",
+      "role": "student",
+      "email": "student@sukiso.example",
+      "className": "12A1",
+      "learned": [
+        "e01",
+        "e04",
+        "e11",
+        "e12",
+        "e14",
+        "e16",
+        "e17",
+        "e23",
+        "e08",
+        "e10",
+        "e05",
+        "e09"
+      ],
+      "readIds": [],
+      "salt": "sukiso-demo-01",
+      "passwordHash": "EWoa9JYpLSnRJqeQD8EH1vGPT2T8x4dK0CURSRCuLxI=",
+      "status": "active"
+    },
+    {
+      "id": "u2",
+      "name": "Trần Thu Hà",
+      "role": "teacher",
+      "email": "teacher@sukiso.example",
+      "className": "12A1",
+      "learned": [],
+      "readIds": [],
+      "salt": "sukiso-demo-02",
+      "passwordHash": "uKTwHIvX5fNeVQGFsr9g9EApsaZLkbWcs0v523WDvG4=",
+      "status": "active"
+    },
+    {
+      "id": "u3",
+      "name": "Lê Hoài An",
+      "role": "admin",
+      "email": "admin@sukiso.example",
+      "className": "",
+      "learned": [],
+      "readIds": [],
+      "salt": "sukiso-demo-03",
+      "passwordHash": "VswrRvyD71Gl+hYSPFa5xbTK8YLvkRz9szhByYiTHJ8=",
+      "status": "active"
+    },
+    {
+      "id": "u4",
+      "name": "Phạm Khánh Linh",
+      "role": "student",
+      "email": "student4@sukiso.example",
+      "className": "12A1",
+      "learned": [],
+      "readIds": [],
+      "salt": "sukiso-demo-04",
+      "passwordHash": "9QZsA9CnmGYAEQHAwMqRYdeH7vr0bCjl3bqfdp0lK7o=",
+      "status": "active"
+    },
+    {
+      "id": "u5",
+      "name": "Đỗ Gia Bảo",
+      "role": "student",
+      "email": "student5@sukiso.example",
+      "className": "12A1",
+      "learned": [],
+      "readIds": [],
+      "salt": "sukiso-demo-05",
+      "passwordHash": "e3v9KmbDfpulEF39BRN5cSMm31YQ6Gy8pLZ9Oh9rO2A=",
+      "status": "active"
+    },
+    {
+      "id": "u6",
+      "name": "Nguyễn Hoàng Nam",
+      "role": "student",
+      "email": "student6@sukiso.example",
+      "className": "12A2",
+      "learned": [],
+      "readIds": [],
+      "salt": "sukiso-demo-06",
+      "passwordHash": "t+BH2smYjJXmzrWVpeByEpMiEE7zYZYXpOEV8rrz75U=",
+      "status": "active"
+    },
+    {
+      "id": "u7",
+      "name": "Vũ Ngọc Mai",
+      "role": "student",
+      "email": "student7@sukiso.example",
+      "className": "12A2",
+      "learned": [],
+      "readIds": [],
+      "salt": "sukiso-demo-07",
+      "passwordHash": "Q7pFmUVmSKYTg/83qNblKf8lvjcrwozVt6AW4MICrWA=",
+      "status": "active"
+    },
+    {
+      "id": "u8",
+      "name": "Đặng Quang Minh",
+      "role": "teacher",
+      "email": "teacher8@sukiso.example",
+      "className": "12A2",
+      "learned": [],
+      "readIds": [],
+      "salt": "sukiso-demo-08",
+      "passwordHash": "IRf654URkI8I2jBwsLuPjmJwDFihk0qbGLwR0+uPAzw=",
+      "status": "active"
+    },
+    {
+      "id": "u9",
+      "name": "Phan Hà My",
+      "role": "student",
+      "email": "student9@sukiso.example",
+      "className": "12A1",
+      "learned": [],
+      "readIds": [],
+      "salt": "sukiso-demo-09",
+      "passwordHash": "WVkEVkY2hY7Rpu5EXvJUCOJ9PRvj1Be+n5HzyaDJ4kk=",
+      "status": "active"
+    }
+  ],
+  "periods": [
+    {
+      "id": "p1",
+      "title": "Thế giới trong và sau Chiến tranh lạnh",
+      "short": "Trật tự thế giới",
+      "start": 1922,
+      "end": 1991,
+      "image": "berlin",
+      "description": "Theo dấu sự hình thành, đối đầu và tan rã của trật tự hai cực Ianta.",
+      "books": [
+        "KNTT",
+        "CTST",
+        "CD"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "p2",
+      "title": "ASEAN – Những chặng đường lịch sử",
+      "short": "Hành trình ASEAN",
+      "start": 1967,
+      "end": 2015,
+      "image": "asean",
+      "description": "Từ năm nước sáng lập đến mạng lưới hợp tác của Cộng đồng ASEAN.",
+      "books": [
+        "KNTT",
+        "CTST",
+        "CD"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "p3",
+      "title": "Cách mạng tháng Tám, chiến tranh giải phóng dân tộc và bảo vệ Tổ quốc",
+      "short": "Giải phóng dân tộc",
+      "start": 1285,
+      "end": 2007,
+      "image": "dien-bien",
+      "description": "Tìm hiểu bước ngoặt năm 1945, hai cuộc kháng chiến và nhiệm vụ bảo vệ chủ quyền.",
+      "books": [
+        "KNTT",
+        "CTST",
+        "CD"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "p4",
+      "title": "Công cuộc Đổi mới ở Việt Nam từ năm 1986",
+      "short": "Công cuộc Đổi mới",
+      "start": 1976,
+      "end": 2020,
+      "image": "sai-gon",
+      "description": "Nhìn lại sự thay đổi trong quản lý kinh tế, sản xuất và đời sống.",
+      "books": [
+        "KNTT",
+        "CTST",
+        "CD"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "p5",
+      "title": "Lịch sử đối ngoại của Việt Nam thời cận – hiện đại",
+      "short": "Đối ngoại Việt Nam",
+      "start": 1906,
+      "end": 2007,
+      "image": "paris",
+      "description": "Từ vận động quốc tế đến đàm phán hòa bình và hội nhập đa phương.",
+      "books": [
+        "KNTT",
+        "CTST",
+        "CD"
+      ],
+      "status": "active"
+    },
+    {
+      "id": "p6",
+      "title": "Hồ Chí Minh trong lịch sử Việt Nam",
+      "short": "Hồ Chí Minh",
+      "start": 1911,
+      "end": 1987,
+      "image": "nha-rong",
+      "description": "Từ hành trình tìm đường cứu nước đến vai trò lãnh đạo cách mạng và dấu ấn quốc tế.",
+      "books": [
+        "KNTT",
+        "CTST",
+        "CD"
+      ],
+      "status": "active"
+    }
+  ],
+  "events": [
+    {
+      "id": "e01",
+      "periodId": "p1",
+      "date": "1945-02-04",
+      "year": 1945,
+      "title": "Hội nghị Ianta",
+      "image": "ianta",
+      "figures": "I. Stalin, F. Roosevelt và W. Churchill",
+      "summary": "Từ ngày 4 đến 11/2/1945, lãnh đạo Liên Xô, Mỹ và Anh gặp nhau tại Ianta khi Chiến tranh thế giới thứ hai sắp kết thúc.",
+      "detail": "Ba cường quốc thảo luận việc đánh bại phe phát xít, tổ chức lại thế giới sau chiến tranh và thống nhất một số nguyên tắc hình thành Liên hợp quốc.",
+      "meaning": "Những quyết định tại Ianta cùng các thỏa thuận sau đó góp phần hình thành khuôn khổ trật tự hai cực.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e02",
+      "periodId": "p1",
+      "date": "1945-10-24",
+      "year": 1945,
+      "title": "Liên hợp quốc ra đời",
+      "image": "lien-hop-quoc",
+      "figures": "Đại diện các nước sáng lập",
+      "summary": "Hiến chương Liên hợp quốc có hiệu lực ngày 24/10/1945 sau khi được ký tại San Francisco ngày 26/6.",
+      "detail": "Các quốc gia xây dựng cơ chế hợp tác đa phương dựa trên nguyên tắc bình đẳng chủ quyền, giải quyết tranh chấp bằng biện pháp hòa bình và tôn trọng nghĩa vụ quốc tế.",
+      "meaning": "Tổ chức tạo diễn đàn chung để duy trì hòa bình, an ninh quốc tế, thúc đẩy phát triển và bảo vệ quyền con người.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 1",
+        "CTST": "Lịch sử 12 · Bài 1",
+        "CD": "Lịch sử 12 · Bài 1"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e03",
+      "periodId": "p1",
+      "date": "1947-03-12",
+      "year": 1947,
+      "title": "Chiến tranh lạnh bắt đầu",
+      "image": "ianta",
+      "figures": "Harry S. Truman",
+      "summary": "Tổng thống Mỹ công bố thông điệp trước Quốc hội, đề nghị viện trợ cho Hy Lạp và Thổ Nhĩ Kỳ.",
+      "detail": "Học thuyết Truman thể hiện chủ trương ngăn chặn ảnh hưởng của Liên Xô. Các liên minh quân sự đối lập lần lượt ra đời trong những năm tiếp theo.",
+      "meaning": "Đối đầu giữa hai siêu cường chi phối nhiều quan hệ quốc tế và làm gia tăng nguy cơ xung đột cục bộ.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e04",
+      "periodId": "p2",
+      "date": "1967-08-08",
+      "year": 1967,
+      "title": "ASEAN thành lập",
+      "image": "asean",
+      "figures": "Ngoại trưởng năm nước sáng lập",
+      "summary": "Indonesia, Malaysia, Philippines, Singapore và Thái Lan ký Tuyên bố Bangkok thành lập ASEAN.",
+      "detail": "Năm nước hướng đến tăng trưởng kinh tế, tiến bộ xã hội, phát triển văn hóa và hòa bình trong khu vực giữa bối cảnh Chiến tranh lạnh.",
+      "meaning": "ASEAN đặt nền tảng cho hợp tác khu vực Đông Nam Á và quá trình mở rộng thành viên.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 4",
+        "CTST": "Lịch sử 12 · Bài 4",
+        "CD": "Lịch sử 12 · Bài 4"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e05",
+      "periodId": "p2",
+      "date": "1995-07-28",
+      "year": 1995,
+      "title": "Việt Nam gia nhập ASEAN",
+      "image": "asean",
+      "figures": "Nguyễn Mạnh Cầm",
+      "summary": "Việt Nam trở thành thành viên thứ bảy của ASEAN tại Bandar Seri Begawan, Brunei.",
+      "detail": "Sau khi Brunei gia nhập năm 1984, việc kết nạp Việt Nam mở thêm cơ hội giao lưu kinh tế và hợp tác chính trị giữa các nước trong khu vực.",
+      "meaning": "Bước tiến về hội nhập khu vực góp phần thúc đẩy quá trình mở rộng ASEAN ra toàn Đông Nam Á.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 4",
+        "CTST": "Lịch sử 12 · Bài 4",
+        "CD": "Lịch sử 12 · Bài 4"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e06",
+      "periodId": "p2",
+      "date": "2015-12-31",
+      "year": 2015,
+      "title": "Cộng đồng ASEAN hình thành",
+      "image": "asean",
+      "figures": "Lãnh đạo các nước ASEAN",
+      "summary": "Cộng đồng ASEAN chính thức hình thành sau Tuyên bố Kuala Lumpur ngày 22/11/2015.",
+      "detail": "Ba trụ cột gồm Chính trị – An ninh, Kinh tế và Văn hóa – Xã hội. Hợp tác tập trung vào liên kết thị trường, an ninh chung và đời sống người dân.",
+      "meaning": "Các nước gắn kết sâu hơn, đồng thời phải phối hợp giải quyết chênh lệch phát triển và những vấn đề xuyên biên giới.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 5",
+        "CTST": "Lịch sử 12 · Bài 5",
+        "CD": "Lịch sử 12 · Bài 5"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e07",
+      "periodId": "p1",
+      "date": "1972-05-26",
+      "year": 1972,
+      "title": "Hòa hoãn Đông – Tây",
+      "image": "ianta",
+      "figures": "Richard Nixon và Leonid Brezhnev",
+      "summary": "Trong chuyến thăm Moskva của Tổng thống Mỹ, hai siêu cường đạt thỏa thuận hạn chế vũ khí chiến lược.",
+      "detail": "Hiệp ước ABM và thỏa thuận tạm thời SALT I giới hạn một số hệ thống vũ khí. Đối thoại cấp cao diễn ra song song với cạnh tranh ở nhiều địa bàn.",
+      "meaning": "Đây là biểu hiện tiêu biểu của xu thế hòa hoãn từ đầu thập niên 1970.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e08",
+      "periodId": "p6",
+      "date": "1911-06-05",
+      "year": 1911,
+      "title": "Ra đi tìm đường cứu nước",
+      "image": "nha-rong",
+      "figures": "Nguyễn Tất Thành",
+      "summary": "Từ Bến Nhà Rồng, Nguyễn Tất Thành rời Sài Gòn trên con tàu Amiral Latouche-Tréville.",
+      "detail": "Người làm việc trên tàu với tên Văn Ba, đến nhiều nước để tìm hiểu thực tiễn đời sống và các con đường giải phóng dân tộc.",
+      "meaning": "Hành trình mở đầu quá trình tìm đường cứu nước và tiếp cận các phong trào cách mạng thế giới.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 15",
+        "CTST": "Lịch sử 12 · Bài 14",
+        "CD": "Lịch sử 12 · Bài 14"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e09",
+      "periodId": "p6",
+      "date": "1930-02-03",
+      "year": 1930,
+      "title": "Đảng Cộng sản Việt Nam ra đời",
+      "image": "viet-bac",
+      "figures": "Nguyễn Ái Quốc",
+      "summary": "Đầu năm 1930, Nguyễn Ái Quốc chủ trì Hội nghị hợp nhất các tổ chức cộng sản tại Hương Cảng. Ngày 3/2 được lấy làm ngày thành lập Đảng.",
+      "detail": "Hội nghị quyết định thành lập Đảng Cộng sản Việt Nam và thông qua các văn kiện do Nguyễn Ái Quốc soạn thảo, hợp thành Cương lĩnh chính trị đầu tiên.",
+      "meaning": "Cách mạng Việt Nam có tổ chức lãnh đạo thống nhất và đường lối giải phóng dân tộc.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 16",
+        "CTST": "Lịch sử 12 · Bài 15",
+        "CD": "Lịch sử 12 · Bài 15"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e10",
+      "periodId": "p3",
+      "date": "1941-05-19",
+      "year": 1941,
+      "title": "Mặt trận Việt Minh ra đời",
+      "image": "viet-bac",
+      "figures": "Nguyễn Ái Quốc",
+      "summary": "Hội nghị Trung ương 8 họp tại Pác Bó từ ngày 10 đến 19/5/1941, đặt nhiệm vụ giải phóng dân tộc lên hàng đầu.",
+      "detail": "Mặt trận Việt Nam Độc lập Đồng minh tập hợp các hội cứu quốc. Căn cứ địa và lực lượng chính trị, vũ trang được xây dựng để chuẩn bị khởi nghĩa.",
+      "meaning": "Khối đoàn kết toàn dân tạo nền tảng quan trọng cho Tổng khởi nghĩa năm 1945.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e11",
+      "periodId": "p3",
+      "date": "1945-08-19",
+      "year": 1945,
+      "title": "Cách mạng tháng Tám",
+      "image": "thang-tam",
+      "figures": "Ủy ban Khởi nghĩa toàn quốc và nhân dân Việt Nam",
+      "summary": "Ngày 19/8/1945, cuộc khởi nghĩa giành chính quyền ở Hà Nội thắng lợi.",
+      "detail": "Tại Tân Trào, Quốc dân Đại hội bầu Ủy ban Dân tộc giải phóng Việt Nam do Hồ Chí Minh làm Chủ tịch. Khi Nhật Bản đầu hàng Đồng minh, nhân dân chớp thời cơ tổng khởi nghĩa. Sau Hà Nội, Huế giành chính quyền ngày 23/8 và Sài Gòn ngày 25/8.",
+      "meaning": "Thắng lợi trên cả nước mở đường thành lập nước Việt Nam Dân chủ Cộng hòa.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e12",
+      "periodId": "p3",
+      "date": "1945-09-02",
+      "year": 1945,
+      "title": "Tuyên ngôn Độc lập",
+      "image": "ba-dinh",
+      "figures": "Chủ tịch Hồ Chí Minh",
+      "summary": "Tại Quảng trường Ba Đình, Hà Nội, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+      "detail": "Chính phủ lâm thời ra mắt quốc dân. Nhà nước mới khẳng định nền độc lập và quyết tâm bảo vệ quyền tự do của dân tộc Việt Nam.",
+      "meaning": "Sự kiện mở ra kỷ nguyên độc lập dân tộc và đặt ra nhiệm vụ xây dựng, bảo vệ chính quyền mới.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e13",
+      "periodId": "p5",
+      "date": "1946-03-06",
+      "year": 1946,
+      "title": "Hiệp định Sơ bộ Việt – Pháp",
+      "image": "ba-dinh",
+      "figures": "Hồ Chí Minh, Vũ Hồng Khanh và Jean Sainteny",
+      "summary": "Chính phủ Việt Nam Dân chủ Cộng hòa ký Hiệp định Sơ bộ với đại diện Chính phủ Pháp tại Hà Nội.",
+      "detail": "Pháp công nhận Việt Nam là quốc gia tự do trong Liên bang Đông Dương và Liên hiệp Pháp. Việt Nam đồng ý cho một số quân Pháp ra Bắc thay quân Trung Hoa Dân quốc giải giáp Nhật.",
+      "meaning": "Hiệp định giúp tránh cùng lúc đối đầu nhiều đối thủ và tạo thêm thời gian củng cố lực lượng.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 13",
+        "CTST": "Lịch sử 12 · Bài 13",
+        "CD": "Lịch sử 12 · Bài 12"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e14",
+      "periodId": "p3",
+      "date": "1946-12-19",
+      "year": 1946,
+      "title": "Toàn quốc kháng chiến",
+      "image": "hoang-thanh",
+      "figures": "Hồ Chí Minh và quân dân cả nước",
+      "summary": "Trước các hành động mở rộng xâm lược của Pháp, cuộc kháng chiến toàn quốc bùng nổ tối 19/12/1946.",
+      "detail": "Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến. Quân dân Hà Nội và các đô thị phía bắc vĩ tuyến 16 chiến đấu, giam chân quân Pháp. Cơ quan đầu não và cơ sở vật chất được chuyển đến nơi an toàn.",
+      "meaning": "Chiến đấu ở đô thị tạo điều kiện đưa cả nước bước vào cuộc kháng chiến lâu dài.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e15",
+      "periodId": "p3",
+      "date": "1951-02-11",
+      "year": 1951,
+      "title": "Đại hội đại biểu lần thứ II",
+      "image": "trong-phao",
+      "figures": "Hồ Chí Minh và Trường Chinh",
+      "summary": "Đại hội II họp từ ngày 11 đến 19/2/1951 tại Chiêm Hóa, Tuyên Quang, trong kháng chiến chống Pháp.",
+      "detail": "Đại hội quyết định đưa Đảng ra hoạt động công khai tại Việt Nam với tên Đảng Lao động Việt Nam, bàn nhiệm vụ kháng chiến và kiến quốc.",
+      "meaning": "Đường lối kháng chiến được bổ sung, củng cố vai trò lãnh đạo trong giai đoạn mới.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e16",
+      "periodId": "p3",
+      "date": "1954-05-07",
+      "year": 1954,
+      "title": "Chiến thắng Điện Biên Phủ",
+      "image": "dien-bien",
+      "figures": "Đại tướng Võ Nguyên Giáp",
+      "summary": "Sau 56 ngày đêm chiến đấu, quân đội Việt Nam giành thắng lợi tại Điện Biên Phủ ngày 7/5/1954.",
+      "detail": "Chiến dịch mở màn ngày 13/3 tại Him Lam. Ba đợt tiến công lần lượt phá vỡ các cứ điểm, tiến vào trung tâm Mường Thanh và bắt bộ chỉ huy tập đoàn cứ điểm.",
+      "meaning": "Thắng lợi làm phá sản kế hoạch Nava và tạo lợi thế cho Việt Nam tại Hội nghị Genève.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e17",
+      "periodId": "p5",
+      "date": "1954-07-21",
+      "year": 1954,
+      "title": "Hiệp định Genève về Đông Dương",
+      "image": "geneve",
+      "figures": "Phạm Văn Đồng và các đoàn đàm phán",
+      "summary": "Hội nghị Genève kết thúc ngày 21/7/1954 với các văn kiện về lập lại hòa bình ở Đông Dương.",
+      "detail": "Các hiệp định đình chỉ chiến sự và Tuyên bố cuối cùng đặt ra việc ngừng bắn, tập kết và chuyển quân. Vĩ tuyến 17 là giới tuyến quân sự tạm thời ở Việt Nam.",
+      "meaning": "Miền Bắc được giải phóng, đất nước tạm thời bị chia cắt. Nhiệm vụ thống nhất tiếp tục đặt ra ở cả hai miền.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 13",
+        "CTST": "Lịch sử 12 · Bài 13",
+        "CD": "Lịch sử 12 · Bài 12"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e18",
+      "periodId": "p3",
+      "date": "1960-01-17",
+      "year": 1960,
+      "title": "Phong trào Đồng khởi",
+      "image": "xe-tang",
+      "figures": "Nguyễn Thị Định và nhân dân Bến Tre",
+      "summary": "Ngày 17/1/1960, nhân dân ba xã tại huyện Mỏ Cày, Bến Tre, đồng loạt nổi dậy.",
+      "detail": "Dưới tác động của Nghị quyết 15 năm 1959, phong trào phát triển mạnh từ các cuộc nổi dậy ở nhiều địa phương đến khắp miền Nam.",
+      "meaning": "Cách mạng miền Nam chuyển từ thế giữ gìn lực lượng sang thế tiến công, tạo điều kiện thành lập Mặt trận Dân tộc Giải phóng miền Nam Việt Nam.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12,
+      "photoNote": "Đây là hiện vật trưng bày tại bảo tàng. Ảnh dùng để gợi bối cảnh quân sự của thời kỳ."
+    },
+    {
+      "id": "e19",
+      "periodId": "p3",
+      "date": "1972-12-18",
+      "year": 1972,
+      "title": "Hà Nội – Điện Biên Phủ trên không",
+      "image": "phao-dai-bay",
+      "figures": "Quân và dân miền Bắc",
+      "summary": "Từ ngày 18 đến 29/12/1972, quân dân miền Bắc đánh trả cuộc tập kích đường không chiến lược của Mỹ.",
+      "detail": "Lực lượng phòng không, không quân và nhân dân phối hợp bảo vệ Hà Nội, Hải Phòng và nhiều địa phương trước các đợt tập kích bằng B-52 và máy bay chiến thuật.",
+      "meaning": "Thắng lợi góp phần buộc Mỹ trở lại bàn đàm phán và ký Hiệp định Paris.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e20",
+      "periodId": "p5",
+      "date": "1973-01-27",
+      "year": 1973,
+      "title": "Hiệp định Paris được ký kết",
+      "image": "paris",
+      "figures": "Nguyễn Duy Trinh, Nguyễn Thị Bình và các đại diện ký kết",
+      "summary": "Tại Paris, các bên ký hiệp định về chấm dứt chiến tranh, lập lại hòa bình ở Việt Nam.",
+      "detail": "Hiệp định quy định tôn trọng các quyền dân tộc cơ bản của Việt Nam, ngừng bắn ở miền Nam và rút quân Mỹ cùng quân đồng minh của Mỹ.",
+      "meaning": "Việc quân Mỹ rút đi làm thay đổi tương quan lực lượng, tạo điều kiện tiến tới giải phóng miền Nam.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 13",
+        "CTST": "Lịch sử 12 · Bài 13",
+        "CD": "Lịch sử 12 · Bài 12"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e21",
+      "periodId": "p3",
+      "date": "1975-04-30",
+      "year": 1975,
+      "title": "Giải phóng miền Nam",
+      "image": "dinh-doc-lap",
+      "figures": "Bộ Chỉ huy Chiến dịch Hồ Chí Minh và quân dân cả nước",
+      "summary": "Trưa 30/4/1975, quân Giải phóng tiến vào Dinh Độc Lập. Chiến dịch Hồ Chí Minh toàn thắng.",
+      "detail": "Sau thắng lợi ở Tây Nguyên và Huế – Đà Nẵng, chiến dịch cuối cùng mở màn ngày 26/4. Các cánh quân tiến vào Sài Gòn, chính quyền Dương Văn Minh tuyên bố đầu hàng.",
+      "meaning": "Cuộc kháng chiến chống Mỹ kết thúc thắng lợi, mở đường hoàn thành thống nhất đất nước về mặt nhà nước năm 1976.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e22",
+      "periodId": "p3",
+      "date": "2007-04-11",
+      "year": 2007,
+      "title": "Thành lập thị trấn Trường Sa",
+      "image": "truong-sa",
+      "figures": "Chính phủ Việt Nam",
+      "summary": "Chính phủ ban hành Nghị định 65/2007/NĐ-CP về điều chỉnh địa giới hành chính tại Khánh Hòa.",
+      "detail": "Thị trấn Trường Sa cùng hai xã Song Tử Tây và Sinh Tồn được thành lập thuộc huyện Trường Sa theo cơ cấu hành chính tại thời điểm năm 2007.",
+      "meaning": "Đây là một hoạt động quản lý hành chính và thực thi chủ quyền của Việt Nam trên Biển Đông.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 9",
+        "CTST": "Lịch sử 12 · Bài 9",
+        "CD": "Lịch sử 12 · Bài 9"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e23",
+      "periodId": "p4",
+      "date": "1986-12-15",
+      "year": 1986,
+      "title": "Đại hội VI mở đầu công cuộc Đổi mới",
+      "image": "sai-gon",
+      "figures": "Đại hội đại biểu toàn quốc lần thứ VI của Đảng",
+      "summary": "Đại hội VI diễn ra tại Hà Nội từ ngày 15 đến 18/12/1986, đề ra đường lối đổi mới toàn diện đất nước.",
+      "detail": "Trọng tâm là đổi mới kinh tế, từng bước khắc phục cơ chế tập trung quan liêu bao cấp và phát triển nền kinh tế nhiều thành phần.",
+      "meaning": "Đường lối mới tạo cơ sở cho các cải cách sản xuất, nâng cao đời sống và mở rộng hợp tác kinh tế quốc tế.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 10",
+        "CTST": "Lịch sử 12 · Bài 10",
+        "CD": "Lịch sử 12 · Bài 10"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e24",
+      "periodId": "p4",
+      "date": "1988-04-05",
+      "year": 1988,
+      "title": "Khoán 10 trong nông nghiệp",
+      "image": "sai-gon",
+      "figures": "Bộ Chính trị và các hộ nông dân",
+      "summary": "Nghị quyết 10 về đổi mới quản lý kinh tế nông nghiệp được ban hành ngày 5/4/1988.",
+      "detail": "Chính sách mở rộng quyền chủ động của hộ nông dân trong tổ chức sản xuất, gắn kết quả lao động với lợi ích của người sản xuất.",
+      "meaning": "Sản xuất lương thực được thúc đẩy, Việt Nam từng bước bảo đảm an ninh lương thực và mở rộng xuất khẩu gạo.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 11",
+        "CTST": "Lịch sử 12 · Bài 11",
+        "CD": "Lịch sử 12 · Bài 11"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e25",
+      "periodId": "p5",
+      "date": "2007-01-11",
+      "year": 2007,
+      "title": "Việt Nam trở thành thành viên WTO",
+      "image": "sai-gon",
+      "figures": "Việt Nam và Tổ chức Thương mại Thế giới",
+      "summary": "Ngày 11/1/2007, Việt Nam chính thức trở thành thành viên thứ 150 của WTO.",
+      "detail": "Quá trình đàm phán kéo dài nhiều năm dẫn đến các cam kết về mở cửa thị trường và điều chỉnh chính sách thương mại.",
+      "meaning": "Doanh nghiệp có thêm cơ hội tiếp cận thị trường quốc tế, đồng thời chịu sức ép cạnh tranh và đổi mới công nghệ.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 14",
+        "CTST": "Lịch sử 12 · Bài 13",
+        "CD": "Lịch sử 12 · Bài 13"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e26",
+      "periodId": "p1",
+      "date": "1989-11-09",
+      "year": 1989,
+      "title": "Bức tường Berlin mở cửa",
+      "image": "berlin",
+      "figures": "Người dân Đông và Tây Berlin",
+      "summary": "Tối 9/11/1989, các cửa khẩu trên Bức tường Berlin được mở cho người dân qua lại.",
+      "detail": "Áp lực xã hội và biến động chính trị tại Đông Âu dẫn đến thay đổi quy định đi lại. Đông và Tây Đức tiến tới thống nhất ngày 3/10/1990.",
+      "meaning": "Sự kiện trở thành biểu tượng về sự suy giảm đối đầu Đông – Tây ở châu Âu.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e27",
+      "periodId": "p1",
+      "date": "1991-12-26",
+      "year": 1991,
+      "title": "Trật tự hai cực Ianta tan rã",
+      "image": "berlin",
+      "figures": "Liên Xô và các nước cộng hòa",
+      "summary": "Sự tan rã của Liên Xô vào cuối tháng 12/1991 đánh dấu sự sụp đổ của trật tự thế giới hai cực Ianta.",
+      "detail": "Sau tuyên bố chấm dứt Chiến tranh lạnh tại Malta năm 1989, biến động ở Đông Âu và Liên Xô làm thay đổi sâu sắc tương quan lực lượng thế giới.",
+      "meaning": "Xu thế đa cực, nhiều trung tâm dần phát triển. Các nước điều chỉnh chiến lược trong bối cảnh vừa hợp tác vừa cạnh tranh.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 3",
+        "CTST": "Lịch sử 12 · Bài 3",
+        "CD": "Lịch sử 12 · Bài 3"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e28",
+      "periodId": "p2",
+      "date": "1999-04-30",
+      "year": 1999,
+      "title": "Từ ASEAN-5 đến ASEAN-10",
+      "image": "asean",
+      "figures": "Các nước thành viên ASEAN",
+      "summary": "Campuchia gia nhập ASEAN tại Hà Nội, nâng số thành viên lên mười vào năm 1999.",
+      "detail": "Sau Việt Nam, Lào và Myanmar gia nhập năm 1997. Campuchia hoàn tất bước mở rộng từ năm nước sáng lập lên mười nước Đông Nam Á.",
+      "meaning": "Quá trình mở rộng tạo tiền đề cho hợp tác bao trùm hơn và xây dựng Cộng đồng ASEAN.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 4",
+        "CTST": "Lịch sử 12 · Bài 4",
+        "CD": "Lịch sử 12 · Bài 4"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e29",
+      "periodId": "p6",
+      "date": "1975-08-29",
+      "year": 1975,
+      "title": "Khánh thành Lăng Chủ tịch Hồ Chí Minh",
+      "image": "lang-bac",
+      "figures": "Nhân dân Việt Nam và các chuyên gia Liên Xô",
+      "summary": "Lăng Chủ tịch Hồ Chí Minh được khánh thành tại Quảng trường Ba Đình, Hà Nội.",
+      "detail": "Công trình khởi công năm 1973 với sự tham gia của nhiều địa phương và sự hỗ trợ của chuyên gia Liên Xô.",
+      "meaning": "Không gian tưởng niệm gắn ký ức về Chủ tịch Hồ Chí Minh với địa điểm ra đời của nước Việt Nam Dân chủ Cộng hòa.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 17",
+        "CTST": "Lịch sử 12 · Bài 16",
+        "CD": "Lịch sử 12 · Bài 16"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e30",
+      "periodId": "p5",
+      "date": "1977-09-20",
+      "year": 1977,
+      "title": "Việt Nam gia nhập Liên hợp quốc",
+      "image": "lien-hop-quoc",
+      "figures": "Đoàn đại biểu Việt Nam tại Liên hợp quốc",
+      "summary": "Đại hội đồng kết nạp Việt Nam là thành viên thứ 149 của Liên hợp quốc.",
+      "detail": "Sau khi đất nước thống nhất, Việt Nam mở rộng quan hệ đa phương và tham gia các hoạt động hợp tác về phát triển, an sinh, giáo dục và hòa bình.",
+      "meaning": "Việt Nam có thêm một diễn đàn để thúc đẩy hợp tác và đóng góp vào các vấn đề chung của thế giới.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 14",
+        "CTST": "Lịch sử 12 · Bài 13",
+        "CD": "Lịch sử 12 · Bài 13"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e31",
+      "periodId": "p3",
+      "date": "1945-09-08",
+      "year": 1945,
+      "title": "Phong trào Bình dân học vụ",
+      "image": "van-mieu",
+      "figures": "Hồ Chí Minh và các giáo viên tình nguyện",
+      "summary": "Chính phủ lâm thời thành lập Nha Bình dân học vụ để chống nạn mù chữ.",
+      "detail": "Người biết chữ hướng dẫn người chưa biết chữ. Các lớp học chữ Quốc ngữ được mở ở nhiều địa phương trong điều kiện cơ sở vật chất thiếu thốn.",
+      "meaning": "Phong trào góp phần nâng cao dân trí và củng cố chính quyền cách mạng còn non trẻ.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e32",
+      "periodId": "p3",
+      "date": "1963-01-02",
+      "year": 1963,
+      "title": "Chiến thắng Ấp Bắc",
+      "image": "xe-tang",
+      "figures": "Quân và dân Mỹ Tho",
+      "summary": "Tại Ấp Bắc, quân dân miền Nam đánh bại cuộc hành quân của quân đội Sài Gòn do cố vấn Mỹ chỉ huy.",
+      "detail": "Lực lượng tại chỗ phối hợp chiến đấu chống chiến thuật trực thăng vận và thiết xa vận trong chiến lược Chiến tranh đặc biệt.",
+      "meaning": "Thắng lợi cho thấy khả năng đánh bại chiến lược này và cổ vũ phong trào đấu tranh trên toàn miền Nam.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12,
+      "photoNote": "Đây là hiện vật trưng bày tại bảo tàng. Ảnh dùng để gợi bối cảnh quân sự của thời kỳ."
+    },
+    {
+      "id": "e33",
+      "periodId": "p3",
+      "date": "1947-10-07",
+      "year": 1947,
+      "title": "Chiến dịch Việt Bắc thu – đông",
+      "image": "trong-phao",
+      "figures": "Quân dân Việt Bắc",
+      "summary": "Thực dân Pháp mở cuộc tiến công quy mô lớn lên căn cứ địa Việt Bắc vào tháng 10/1947.",
+      "detail": "Lực lượng kháng chiến tổ chức đánh địch trên đường bộ, đường sông và tại các vị trí quân Pháp nhảy dù, bảo vệ cơ quan đầu não kháng chiến.",
+      "meaning": "Chiến thắng Việt Bắc làm thất bại chiến lược đánh nhanh thắng nhanh của Pháp.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e34",
+      "periodId": "p6",
+      "date": "1925-06",
+      "year": 1925,
+      "title": "Hội Việt Nam Cách mạng Thanh niên",
+      "image": "viet-bac",
+      "figures": "Nguyễn Ái Quốc",
+      "summary": "Tháng 6/1925, Nguyễn Ái Quốc thành lập Hội Việt Nam Cách mạng Thanh niên tại Quảng Châu, Trung Quốc.",
+      "detail": "Hội tổ chức huấn luyện cán bộ, xuất bản báo Thanh niên và truyền bá lý luận cách mạng tới thanh niên yêu nước. Năm 1928, Hội thực hiện chủ trương vô sản hóa.",
+      "meaning": "Hoạt động của Hội góp phần chuẩn bị về tư tưởng, chính trị và tổ chức cho sự ra đời của Đảng.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 16",
+        "CTST": "Lịch sử 12 · Bài 15",
+        "CD": "Lịch sử 12 · Bài 15"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e35",
+      "periodId": "p5",
+      "date": "1911",
+      "year": 1911,
+      "title": "Phan Châu Trinh hoạt động tại Pháp",
+      "image": "van-mieu",
+      "figures": "Phan Châu Trinh",
+      "summary": "Năm 1911, Phan Châu Trinh sang Pháp, tiếp tục con đường vận động cải cách.",
+      "detail": "Ông liên hệ với người Việt yêu nước, vận động dư luận tiến bộ ở Pháp, phê phán chính sách cai trị thuộc địa và đề cao khai dân trí.",
+      "meaning": "Các hoạt động đó góp phần đưa vấn đề Việt Nam đến công chúng Pháp và mở rộng liên hệ quốc tế của phong trào yêu nước.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 12",
+        "CTST": "Lịch sử 12 · Bài 12",
+        "CD": "Lịch sử 12 · Bài 12"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e36",
+      "periodId": "p1",
+      "date": "1989-12-03",
+      "year": 1989,
+      "title": "Hội nghị thượng đỉnh Malta",
+      "image": "berlin",
+      "figures": "George H. W. Bush và Mikhail Gorbachev",
+      "summary": "Tại cuộc gặp ngày 2 và 3/12/1989 ở Malta, lãnh đạo hai siêu cường tuyên bố chấm dứt Chiến tranh lạnh.",
+      "detail": "Cạnh tranh quân sự kéo dài gây tốn kém, trong khi hai nước đều cần điều kiện quốc tế thuận lợi để tập trung giải quyết các vấn đề trong nước.",
+      "meaning": "Tình trạng đối đầu giữa hai cực dịu đi rõ rệt. Trật tự hai cực tiếp tục tan rã trong những năm sau đó.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e37",
+      "periodId": "p4",
+      "date": "2011",
+      "year": 2011,
+      "title": "Chiến lược phát triển giai đoạn 2011–2020",
+      "image": "sai-gon",
+      "figures": "Đại hội XI của Đảng và nhân dân Việt Nam",
+      "summary": "Đại hội XI thông qua chiến lược phát triển kinh tế – xã hội cho giai đoạn 2011–2020.",
+      "detail": "Quá trình tái cơ cấu kinh tế, đổi mới mô hình tăng trưởng và tăng cường hợp tác quốc tế được thúc đẩy. Cơ sở hạ tầng và đời sống có nhiều chuyển biến.",
+      "meaning": "Những kết quả của giai đoạn này cho thấy vai trò của nội lực, cải cách thể chế và hội nhập kinh tế.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 11",
+        "CTST": "Lịch sử 12 · Bài 11",
+        "CD": "Lịch sử 12 · Bài 11"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e38",
+      "periodId": "p3",
+      "date": "1427",
+      "year": 1427,
+      "title": "Thắng lợi của khởi nghĩa Lam Sơn",
+      "image": "hoang-thanh",
+      "figures": "Lê Lợi và Nguyễn Trãi",
+      "summary": "Thắng lợi Chi Lăng – Xương Giang và Hội thề Đông Quan khép lại cuộc khởi nghĩa Lam Sơn năm 1427.",
+      "detail": "Nghĩa quân đánh bại viện binh và buộc quân Minh rút về nước. Năm 1428, Lê Lợi lên ngôi hoàng đế, đóng đô tại Đông Kinh.",
+      "meaning": "Đại Việt khôi phục nền độc lập và bước vào thời Lê sơ. Liên hệ với truyền thống đấu tranh giải phóng dân tộc.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 11 · Bài 8",
+        "CTST": "Lịch sử 11 · Bài 8",
+        "CD": "Lịch sử 11 · Bài 8"
+      },
+      "grade": 11
+    },
+    {
+      "id": "e39",
+      "periodId": "p3",
+      "date": "1285",
+      "year": 1285,
+      "title": "Đại Việt đánh bại quân Nguyên",
+      "image": "hoang-thanh",
+      "figures": "Trần Nhân Tông và Trần Quốc Tuấn",
+      "summary": "Quân dân nhà Trần chiến thắng trong cuộc kháng chiến chống quân Nguyên năm 1285.",
+      "detail": "Nhà Trần chủ động rút lui bảo toàn lực lượng, sau đó phản công, giành thắng lợi ở Hàm Tử, Chương Dương và giải phóng Thăng Long.",
+      "meaning": "Chiến thắng bảo vệ độc lập Đại Việt, để lại bài học về đoàn kết và nghệ thuật chọn thời cơ.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 11 · Bài 7",
+        "CTST": "Lịch sử 11 · Bài 7",
+        "CD": "Lịch sử 11 · Bài 7"
+      },
+      "grade": 11
+    },
+    {
+      "id": "e40",
+      "periodId": "p1",
+      "date": "1922-12-30",
+      "year": 1922,
+      "title": "Liên bang Xô viết ra đời",
+      "image": "ianta",
+      "figures": "Đại hội Xô viết toàn Liên bang lần thứ nhất",
+      "summary": "Đại hội thông qua Tuyên ngôn và Hiệp ước thành lập Liên bang Cộng hòa xã hội chủ nghĩa Xô viết.",
+      "detail": "Bốn nước cộng hòa sáng lập gồm Nga, Ukraine, Belarus và Liên bang Ngoại Kavkaz. Ảnh minh họa là lãnh đạo Liên Xô tại Hội nghị Ianta nhiều năm sau đó.",
+      "meaning": "Sự ra đời của Liên Xô cổ vũ nhiều phong trào cách mạng và giải phóng dân tộc trên thế giới.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 11 · Bài 3",
+        "CTST": "Lịch sử 11 · Bài 3",
+        "CD": "Lịch sử 11 · Bài 3"
+      },
+      "grade": 11
+    },
+    {
+      "id": "e41",
+      "periodId": "p4",
+      "date": "1976-07-02",
+      "year": 1976,
+      "title": "Thống nhất đất nước về mặt nhà nước",
+      "image": "ba-dinh",
+      "figures": "Quốc hội khóa VI",
+      "summary": "Quốc hội quyết định tên nước là Cộng hòa xã hội chủ nghĩa Việt Nam.",
+      "detail": "Sau cuộc tổng tuyển cử ngày 25/4/1976, Quốc hội chung của cả nước họp tại Hà Nội, quyết định quốc hiệu, thủ đô và các biểu tượng quốc gia.",
+      "meaning": "Thống nhất về mặt nhà nước tạo điều kiện cho cả nước cùng xây dựng chủ nghĩa xã hội và bước vào công cuộc Đổi mới sau này.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 11 · Bài 4",
+        "CTST": "Lịch sử 11 · Bài 4",
+        "CD": "Lịch sử 11 · Bài 4"
+      },
+      "grade": 11
+    },
+    {
+      "id": "e42",
+      "periodId": "p3",
+      "date": "1978-12-22",
+      "year": 1978,
+      "title": "Bảo vệ biên giới Tây Nam",
+      "image": "xe-tang",
+      "figures": "Quân dân Việt Nam và lực lượng cách mạng Campuchia",
+      "summary": "Ngày 22/12/1978, quân Khmer Đỏ mở cuộc tiến công lớn trên tuyến biên giới Tây Nam của Việt Nam.",
+      "detail": "Sau nhiều vụ xâm phạm biên giới từ năm 1975, cuộc tấn công cuối năm 1978 đẩy xung đột lên cao. Quân dân Việt Nam phản công, đẩy lực lượng xâm lược ra khỏi lãnh thổ.",
+      "meaning": "Việt Nam bảo vệ chủ quyền lãnh thổ, đồng thời giúp lực lượng cách mạng Campuchia lật đổ chế độ diệt chủng vào tháng 1/1979.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 9",
+        "CTST": "Lịch sử 12 · Bài 9",
+        "CD": "Lịch sử 12 · Bài 9"
+      },
+      "grade": 12,
+      "photoNote": "Hiện vật minh họa về quân sự tại bảo tàng. Ảnh không ghi lại trận đánh và không xác định xe này từng tham chiến tại đây."
+    },
+    {
+      "id": "e43",
+      "periodId": "p3",
+      "date": "1979-02-17",
+      "year": 1979,
+      "title": "Chiến đấu bảo vệ biên giới phía Bắc",
+      "image": "xe-tang",
+      "figures": "Quân dân Việt Nam, đặc biệt là các tỉnh biên giới phía Bắc",
+      "summary": "Sáng 17/2/1979, quân Trung Quốc tiến công dọc tuyến biên giới phía Bắc Việt Nam.",
+      "detail": "Quân dân Việt Nam chiến đấu ở Lạng Sơn, Cao Bằng, Lào Cai và nhiều địa bàn khác. Trung Quốc tuyên bố rút quân ngày 5/3/1979. Tình hình biên giới còn căng thẳng trong những năm sau đó.",
+      "meaning": "Cuộc chiến đấu bảo vệ độc lập, chủ quyền và toàn vẹn lãnh thổ của Việt Nam.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 9",
+        "CTST": "Lịch sử 12 · Bài 9",
+        "CD": "Lịch sử 12 · Bài 9"
+      },
+      "grade": 12,
+      "photoNote": "Hiện vật minh họa về quân sự tại bảo tàng. Ảnh không ghi lại trận đánh và không xác định xe này từng tham chiến tại đây."
+    },
+    {
+      "id": "e44",
+      "periodId": "p6",
+      "date": "1987",
+      "year": 1987,
+      "title": "UNESCO và kỷ niệm 100 năm ngày sinh Hồ Chí Minh",
+      "image": "lang-bac",
+      "figures": "Đại hội đồng UNESCO và các quốc gia thành viên",
+      "summary": "Năm 1987, Đại hội đồng UNESCO thông qua nghị quyết về việc kỷ niệm 100 năm ngày sinh Chủ tịch Hồ Chí Minh vào năm 1990.",
+      "detail": "Nghị quyết nhắc tới đóng góp của Hồ Chí Minh đối với sự nghiệp giải phóng dân tộc, văn hóa và giáo dục. Các quốc gia thành viên được khuyến nghị cùng tham gia kỷ niệm.",
+      "meaning": "Qua hoạt động kỷ niệm, có thể tìm hiểu cách cộng đồng quốc tế ghi nhận di sản của Hồ Chí Minh.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 17",
+        "CTST": "Lịch sử 12 · Bài 16",
+        "CD": "Lịch sử 12 · Bài 16"
+      },
+      "grade": 12
+    },
+    {
+      "id": "e45",
+      "periodId": "p5",
+      "date": "1906",
+      "year": 1906,
+      "title": "Phong trào Duy tân ở Trung Kỳ",
+      "image": "van-mieu",
+      "figures": "Phan Châu Trinh, Huỳnh Thúc Kháng, Trần Quý Cáp",
+      "summary": "Từ năm 1906, các sĩ phu khởi xướng cuộc vận động Duy tân ở Trung Kỳ với trọng tâm mở mang dân trí.",
+      "detail": "Các nhà cải cách vận động mở trường, chấn hưng hoạt động kinh tế, thay đổi trang phục và bỏ hủ tục. Phong trào bị đàn áp năm 1908.",
+      "meaning": "Phong trào góp phần đổi mới tư tưởng và đời sống văn hóa. Đây là bối cảnh để tìm hiểu hoạt động về sau của Phan Châu Trinh tại Pháp.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 12 (liên hệ)",
+        "CTST": "Lịch sử 12 · Bài 12 (liên hệ)",
+        "CD": "Lịch sử 12 · Bài 12 (liên hệ)"
+      },
+      "grade": 12,
+      "photoNote": "Ảnh Văn Miếu gợi chủ đề giáo dục, không phải địa điểm khởi phát phong trào."
+    },
+    {
+      "id": "e46",
+      "periodId": "p3",
+      "date": "1944-02",
+      "year": 1944,
+      "title": "Trung đội Cứu quốc quân III ra đời",
+      "image": "viet-bac",
+      "figures": "Các chiến sĩ Cứu quốc quân tại Tuyên Quang",
+      "summary": "Trung đội Cứu quốc quân III được thành lập ở Tuyên Quang tháng 2/1944.",
+      "detail": "Lực lượng Cứu quốc quân vừa hoạt động vũ trang vừa vận động nhân dân, mở rộng cơ sở cách mạng. Tháng 5/1945, các lực lượng vũ trang cách mạng được thống nhất thành Việt Nam Giải phóng quân.",
+      "meaning": "Sự phát triển của lực lượng vũ trang là một phần quá trình chuẩn bị cho Tổng khởi nghĩa.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "grade": 12,
+      "photoNote": "Ảnh Việt Minh năm 1945 minh họa bối cảnh. Đây không phải ảnh lễ thành lập Trung đội."
+    },
+    {
+      "id": "e47",
+      "periodId": "p3",
+      "date": "1945-06-04",
+      "year": 1945,
+      "title": "Thành lập Khu giải phóng Việt Bắc",
+      "image": "viet-bac",
+      "figures": "Hồ Chí Minh, Võ Nguyên Giáp và cán bộ Việt Minh",
+      "summary": "Hội nghị cán bộ Việt Minh quyết định lập Khu giải phóng Việt Bắc và chọn Tân Trào làm trung tâm.",
+      "detail": "Căn cứ cách mạng nối liền phần lớn địa bàn sáu tỉnh Cao Bằng, Bắc Kạn, Lạng Sơn, Hà Giang, Tuyên Quang, Thái Nguyên cùng một số vùng lân cận.",
+      "meaning": "Khu giải phóng trở thành căn cứ quan trọng để chỉ đạo và chuẩn bị Tổng khởi nghĩa tháng Tám năm 1945.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "grade": 12,
+      "photoNote": "Ảnh Việt Minh và thành viên OSS tại Việt Bắc, cùng năm 1945."
+    },
+    {
+      "id": "e48",
+      "periodId": "p3",
+      "date": "1952-05-01",
+      "year": 1952,
+      "title": "Đại hội thi đua toàn quốc lần thứ nhất",
+      "image": "trong-phao",
+      "figures": "Chủ tịch Hồ Chí Minh, các chiến sĩ thi đua và cán bộ gương mẫu",
+      "summary": "Đại hội chiến sĩ thi đua và cán bộ gương mẫu toàn quốc lần thứ nhất khai mạc ngày 1/5/1952.",
+      "detail": "Sau Lời kêu gọi thi đua ái quốc năm 1948, nhiều điển hình xuất hiện trong sản xuất, chiến đấu và phục vụ kháng chiến. Đại hội biểu dương các cá nhân tiêu biểu và phổ biến kinh nghiệm.",
+      "meaning": "Phong trào thi đua huy động sức người và sức của, góp phần xây dựng hậu phương kháng chiến.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "grade": 12,
+      "photoNote": "Hiện vật ở bảo tàng gợi bối cảnh kháng chiến chống Pháp."
+    },
+    {
+      "id": "e49",
+      "periodId": "p3",
+      "date": "1964",
+      "year": 1964,
+      "title": "Chiến thắng An Lão",
+      "image": "xe-tang",
+      "figures": "Quân và dân tại An Lão, Bình Định",
+      "summary": "Cuối năm 1964, quân dân miền Nam giành thắng lợi tại An Lão ở Bình Định.",
+      "detail": "Chiến thắng diễn ra trong giai đoạn chống chiến lược Chiến tranh đặc biệt của Mỹ. Cùng thời kỳ còn có các trận Bình Giã, Ba Gia và Đồng Xoài.",
+      "meaning": "Các thắng lợi liên tiếp góp phần làm phá sản chiến lược Chiến tranh đặc biệt.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12,
+      "photoNote": "Xe tăng trưng bày chỉ minh họa chủ đề quân sự. Ảnh không ghi lại trận An Lão."
+    },
+    {
+      "id": "e50",
+      "periodId": "p3",
+      "date": "1969",
+      "year": 1969,
+      "title": "Mỹ thực hiện Việt Nam hóa chiến tranh",
+      "image": "paris",
+      "figures": "Chính quyền Mỹ và quân đội Sài Gòn",
+      "summary": "Từ năm 1969, Mỹ chuyển sang chiến lược Việt Nam hóa chiến tranh ở miền Nam Việt Nam.",
+      "detail": "Quân đội Sài Gòn giữ vai trò chủ yếu trên bộ với sự hỗ trợ của Mỹ. Mỹ rút dần quân của mình và đồng minh, đồng thời vẫn sử dụng không quân, hải quân và viện trợ quân sự.",
+      "meaning": "Tình hình chiến trường và đấu tranh ngoại giao tác động lẫn nhau trong giai đoạn dẫn đến Hiệp định Paris năm 1973.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12,
+      "photoNote": "Ảnh chụp lễ ký kết năm 1973, ở cuối giai đoạn được đề cập."
+    },
+    {
+      "id": "e51",
+      "periodId": "p3",
+      "date": "1975-01-06",
+      "year": 1975,
+      "title": "Chiến thắng Đường 14 – Phước Long",
+      "image": "xe-tang",
+      "figures": "Quân Giải phóng miền Nam và lực lượng địa phương",
+      "summary": "Ngày 6/1/1975, chiến dịch Đường 14 – Phước Long kết thúc với việc giải phóng toàn tỉnh Phước Long.",
+      "detail": "Chiến dịch bắt đầu ngày 13/12/1974. Thắng lợi cho thấy khả năng đối phó của quân đội Sài Gòn và giúp đánh giá mức độ can thiệp trở lại của Mỹ.",
+      "meaning": "Kết quả củng cố quyết tâm và cho thêm căn cứ để Bộ Chính trị đánh giá thời cơ giải phóng miền Nam.",
+      "status": "active",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "grade": 12,
+      "photoNote": "Hiện vật trưng bày ở bảo tàng. Không xác định xe trong ảnh từng tham gia chiến dịch."
+    }
+  ],
+  "timelines": [
+    {
+      "id": "t1",
+      "title": "Trật tự thế giới",
+      "description": "Theo dấu sự hình thành, đối đầu và tan rã của trật tự hai cực Ianta.",
+      "eventIds": [
+        "e40",
+        "e01",
+        "e02",
+        "e03",
+        "e07",
+        "e26",
+        "e36",
+        "e27"
+      ],
+      "periodId": "p1",
+      "status": "active"
+    },
+    {
+      "id": "t2",
+      "title": "Hành trình ASEAN",
+      "description": "Từ năm nước sáng lập đến mạng lưới hợp tác của Cộng đồng ASEAN.",
+      "eventIds": [
+        "e04",
+        "e05",
+        "e28",
+        "e06"
+      ],
+      "periodId": "p2",
+      "status": "active"
+    },
+    {
+      "id": "t3",
+      "title": "Giải phóng dân tộc",
+      "description": "Tìm hiểu bước ngoặt năm 1945, hai cuộc kháng chiến và nhiệm vụ bảo vệ chủ quyền.",
+      "eventIds": [
+        "e39",
+        "e38",
+        "e10",
+        "e46",
+        "e47",
+        "e11",
+        "e12",
+        "e31",
+        "e14",
+        "e33",
+        "e15",
+        "e48",
+        "e16",
+        "e18",
+        "e32",
+        "e49",
+        "e50",
+        "e19",
+        "e51",
+        "e21",
+        "e42",
+        "e43",
+        "e22"
+      ],
+      "periodId": "p3",
+      "status": "active"
+    },
+    {
+      "id": "t4",
+      "title": "Công cuộc Đổi mới",
+      "description": "Nhìn lại sự thay đổi trong quản lý kinh tế, sản xuất và đời sống.",
+      "eventIds": [
+        "e41",
+        "e23",
+        "e24",
+        "e37"
+      ],
+      "periodId": "p4",
+      "status": "active"
+    },
+    {
+      "id": "t5",
+      "title": "Đối ngoại Việt Nam",
+      "description": "Từ vận động quốc tế đến đàm phán hòa bình và hội nhập đa phương.",
+      "eventIds": [
+        "e45",
+        "e35",
+        "e13",
+        "e17",
+        "e20",
+        "e30",
+        "e25"
+      ],
+      "periodId": "p5",
+      "status": "active"
+    },
+    {
+      "id": "t6",
+      "title": "Hồ Chí Minh",
+      "description": "Theo chân người thanh niên Nguyễn Tất Thành từ Bến Nhà Rồng đến những dấu mốc lập quốc.",
+      "eventIds": [
+        "e08",
+        "e34",
+        "e09",
+        "e10",
+        "e11",
+        "e12",
+        "e13",
+        "e14",
+        "e29",
+        "e44"
+      ],
+      "periodId": "p6",
+      "status": "active"
+    }
+  ],
+  "causalityLinks": [
+    {
+      "id": "c1",
+      "fromEventId": "e08",
+      "toEventId": "e34",
+      "label": "Tìm đường",
+      "explanation": "Hành trình khảo sát thực tiễn dẫn Nguyễn Ái Quốc tới con đường cách mạng vô sản và hoạt động đào tạo cán bộ.",
+      "status": "active"
+    },
+    {
+      "id": "c2",
+      "fromEventId": "e34",
+      "toEventId": "e09",
+      "label": "Chuẩn bị",
+      "explanation": "Cán bộ và cơ sở do Hội xây dựng đặt nền móng cho các tổ chức cộng sản.",
+      "status": "active"
+    },
+    {
+      "id": "c3",
+      "fromEventId": "e09",
+      "toEventId": "e10",
+      "label": "Lãnh đạo",
+      "explanation": "Đảng xác định nhiệm vụ giải phóng dân tộc và chủ trương lập mặt trận thống nhất.",
+      "status": "active"
+    },
+    {
+      "id": "c4",
+      "fromEventId": "e10",
+      "toEventId": "e11",
+      "label": "Tập hợp",
+      "explanation": "Mạng lưới cứu quốc và căn cứ địa giúp huy động lực lượng khi thời cơ khởi nghĩa xuất hiện.",
+      "status": "active"
+    },
+    {
+      "id": "c5",
+      "fromEventId": "e11",
+      "toEventId": "e12",
+      "label": "Thành lập",
+      "explanation": "Giành chính quyền trên cả nước tạo điều kiện công bố nền độc lập và chính phủ mới.",
+      "status": "active"
+    },
+    {
+      "id": "c6",
+      "fromEventId": "e12",
+      "toEventId": "e31",
+      "label": "Kiến quốc",
+      "explanation": "Chính quyền mới cần nhanh chóng giải quyết nạn mù chữ để nâng cao dân trí.",
+      "status": "active"
+    },
+    {
+      "id": "c7",
+      "fromEventId": "e12",
+      "toEventId": "e13",
+      "label": "Bảo vệ",
+      "explanation": "Nhu cầu giữ chính quyền, tránh đối đầu nhiều phía thúc đẩy việc ký kết Hiệp định Sơ bộ.",
+      "status": "active"
+    },
+    {
+      "id": "c8",
+      "fromEventId": "e13",
+      "toEventId": "e14",
+      "label": "Chuyển hướng",
+      "explanation": "Thời gian hòa hoãn giúp chuẩn bị kháng chiến. Pháp tiếp tục mở rộng chiến tranh khiến giải pháp hòa bình không còn khả thi.",
+      "status": "active"
+    },
+    {
+      "id": "c9",
+      "fromEventId": "e14",
+      "toEventId": "e33",
+      "label": "Phòng ngự",
+      "explanation": "Chuyển cơ quan đầu não lên Việt Bắc đặt ra yêu cầu bảo vệ căn cứ trước cuộc tiến công của Pháp.",
+      "status": "active"
+    },
+    {
+      "id": "c10",
+      "fromEventId": "e33",
+      "toEventId": "e16",
+      "label": "Tích lũy",
+      "explanation": "Việc bảo toàn lực lượng cho phép phát triển chiến tranh lâu dài và từng bước giành thế chủ động.",
+      "status": "active"
+    },
+    {
+      "id": "c11",
+      "fromEventId": "e15",
+      "toEventId": "e16",
+      "label": "Chỉ đạo",
+      "explanation": "Đường lối kháng chiến và động viên sức dân góp phần bảo đảm sức người, sức của cho chiến dịch.",
+      "status": "active"
+    },
+    {
+      "id": "c12",
+      "fromEventId": "e16",
+      "toEventId": "e17",
+      "label": "Đàm phán",
+      "explanation": "Thất bại quân sự của Pháp tại Điện Biên Phủ làm thay đổi tương quan lực lượng trên bàn đàm phán.",
+      "status": "active"
+    },
+    {
+      "id": "c13",
+      "fromEventId": "e17",
+      "toEventId": "e18",
+      "label": "Bối cảnh",
+      "explanation": "Sự chia cắt tạm thời và chính sách đàn áp của chính quyền Ngô Đình Diệm đặt ra yêu cầu thay đổi hình thức đấu tranh.",
+      "status": "active"
+    },
+    {
+      "id": "c14",
+      "fromEventId": "e18",
+      "toEventId": "e32",
+      "label": "Chuyển thế",
+      "explanation": "Phong trào Đồng khởi tạo thế tiến công và phát triển lực lượng chống chiến lược Chiến tranh đặc biệt của Mỹ.",
+      "status": "active"
+    },
+    {
+      "id": "c15",
+      "fromEventId": "e19",
+      "toEventId": "e20",
+      "label": "Thúc đẩy",
+      "explanation": "Thất bại của cuộc tập kích cuối năm 1972 góp phần buộc Mỹ nối lại đàm phán và ký hiệp định.",
+      "status": "active"
+    },
+    {
+      "id": "c16",
+      "fromEventId": "e20",
+      "toEventId": "e21",
+      "label": "Thời cơ",
+      "explanation": "Quân Mỹ rút khỏi Việt Nam khiến tương quan lực lượng chuyển biến thuận lợi cho cách mạng miền Nam.",
+      "status": "active"
+    },
+    {
+      "id": "c17",
+      "fromEventId": "e21",
+      "toEventId": "e30",
+      "label": "Mở rộng",
+      "explanation": "Hòa bình và thống nhất nhà nước năm 1976 tạo tiền đề cho việc mở rộng quan hệ đối ngoại đa phương.",
+      "status": "active"
+    },
+    {
+      "id": "c18",
+      "fromEventId": "e21",
+      "toEventId": "e22",
+      "label": "Chủ quyền",
+      "explanation": "Sau khi giải phóng miền Nam, Việt Nam tiếp tục củng cố quản lý hành chính và bảo vệ biển đảo.",
+      "status": "active"
+    },
+    {
+      "id": "c19",
+      "fromEventId": "e01",
+      "toEventId": "e02",
+      "label": "Thống nhất",
+      "explanation": "Tại Ianta, ba cường quốc nhất trí về các vấn đề quan trọng để thành lập tổ chức quốc tế mới.",
+      "status": "active"
+    },
+    {
+      "id": "c20",
+      "fromEventId": "e01",
+      "toEventId": "e03",
+      "label": "Phân cực",
+      "explanation": "Việc phân chia phạm vi ảnh hưởng cùng mâu thuẫn lợi ích sau chiến tranh góp phần dẫn đến đối đầu hai cực.",
+      "status": "active"
+    },
+    {
+      "id": "c21",
+      "fromEventId": "e03",
+      "toEventId": "e07",
+      "label": "Đối thoại",
+      "explanation": "Gánh nặng chạy đua vũ trang thúc đẩy hai bên thương lượng để kiểm soát xung đột.",
+      "status": "active"
+    },
+    {
+      "id": "c22",
+      "fromEventId": "e07",
+      "toEventId": "e36",
+      "label": "Hòa hoãn",
+      "explanation": "Tiến trình đối thoại, dù có gián đoạn, tạo tiền đề cho các cuộc thương lượng chấm dứt đối đầu.",
+      "status": "active"
+    },
+    {
+      "id": "c23",
+      "fromEventId": "e36",
+      "toEventId": "e27",
+      "label": "Chuyển tiếp",
+      "explanation": "Kết thúc đối đầu làm suy yếu nền tảng của trật tự hai cực. Sự tan rã của Liên Xô đánh dấu kết thúc trật tự này.",
+      "status": "active"
+    },
+    {
+      "id": "c24",
+      "fromEventId": "e04",
+      "toEventId": "e05",
+      "label": "Kết nạp",
+      "explanation": "Cơ chế mở rộng thành viên của ASEAN cùng đường lối đối ngoại của Việt Nam tạo điều kiện kết nạp thành viên thứ bảy.",
+      "status": "active"
+    },
+    {
+      "id": "c25",
+      "fromEventId": "e05",
+      "toEventId": "e28",
+      "label": "Mở rộng",
+      "explanation": "Việt Nam gia nhập thúc đẩy liên kết giữa nhóm sáng lập và các nước Đông Dương.",
+      "status": "active"
+    },
+    {
+      "id": "c26",
+      "fromEventId": "e28",
+      "toEventId": "e06",
+      "label": "Liên kết",
+      "explanation": "Mười nước thành viên có cơ sở phối hợp hướng tới một cộng đồng chung trên ba trụ cột.",
+      "status": "active"
+    },
+    {
+      "id": "c27",
+      "fromEventId": "e23",
+      "toEventId": "e24",
+      "label": "Cụ thể hóa",
+      "explanation": "Đường lối đổi mới quản lý kinh tế được cụ thể hóa trong nông nghiệp thông qua Khoán 10.",
+      "status": "active"
+    },
+    {
+      "id": "c28",
+      "fromEventId": "e23",
+      "toEventId": "e05",
+      "label": "Hội nhập",
+      "explanation": "Đổi mới gắn với đa phương hóa quan hệ đối ngoại và tăng cường hợp tác khu vực.",
+      "status": "active"
+    },
+    {
+      "id": "c29",
+      "fromEventId": "e23",
+      "toEventId": "e25",
+      "label": "Mở cửa",
+      "explanation": "Cải cách kinh tế và thể chế là cơ sở để Việt Nam đàm phán các cam kết thương mại quốc tế.",
+      "status": "active"
+    },
+    {
+      "id": "c30",
+      "fromEventId": "e25",
+      "toEventId": "e37",
+      "label": "Cơ hội",
+      "explanation": "Tham gia WTO mở rộng thị trường, tạo thêm động lực nâng cao năng lực cạnh tranh trong giai đoạn tiếp theo.",
+      "status": "active"
+    },
+    {
+      "id": "c31",
+      "fromEventId": "e10",
+      "toEventId": "e47",
+      "label": "Xây dựng căn cứ",
+      "explanation": "Mặt trận Việt Minh tập hợp quần chúng và mở rộng căn cứ, tạo điều kiện để thống nhất các vùng giải phóng.",
+      "status": "active"
+    },
+    {
+      "id": "c32",
+      "fromEventId": "e47",
+      "toEventId": "e11",
+      "label": "Chuẩn bị",
+      "explanation": "Khu giải phóng với trung tâm Tân Trào tạo cơ sở để chuẩn bị và chỉ đạo Tổng khởi nghĩa.",
+      "status": "active"
+    },
+    {
+      "id": "c33",
+      "fromEventId": "e46",
+      "toEventId": "e11",
+      "label": "Lực lượng",
+      "explanation": "Các đơn vị Cứu quốc quân góp phần hình thành lực lượng vũ trang hỗ trợ quần chúng giành chính quyền.",
+      "status": "active"
+    },
+    {
+      "id": "c34",
+      "fromEventId": "e51",
+      "toEventId": "e21",
+      "label": "Nhận định thời cơ",
+      "explanation": "Thắng lợi tại Phước Long giúp đánh giá phản ứng của Mỹ và củng cố quyết tâm giải phóng miền Nam.",
+      "status": "active"
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "q21-I-01",
+      "type": "mcq",
+      "number": 1,
+      "question": "Trong giai đoạn 1969 – 1973, Mĩ có hành động nào sau đây ở Việt Nam?",
+      "options": [
+        "Lôi kéo tất cả các nước châu Phi tham chiến.",
+        "Lôi kéo tất cả các nước châu Á tham chiến.",
+        "Vận động các nước Đông Âu tham chiến.",
+        "Rút quân đồng minh của Mĩ khỏi miền Nam."
+      ],
+      "answer": 3,
+      "examYear": 2021,
+      "examCode": "301",
+      "source": "TN THPT 2021 · Mã 301 · Phần I · Câu 1",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2021-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Trong chiến lược Việt Nam hóa chiến tranh, Mỹ giảm dần sự hiện diện trực tiếp của quân Mỹ và đồng minh. Hiệp định Paris năm 1973 quy định việc rút quân nước ngoài.",
+      "relatedEventId": "e50",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q21-I-02",
+      "type": "mcq",
+      "number": 2,
+      "question": "Một trong những biểu hiện của tình hình Việt Nam giai đoạn 1954 – 1960 là",
+      "options": [
+        "miền Nam chưa được giải phóng.",
+        "cả nước đi lên chủ nghĩa xã hội.",
+        "cả nước độc lập, thống nhất.",
+        "miền Nam được hoàn toàn giải phóng."
+      ],
+      "answer": 0,
+      "examYear": 2021,
+      "examCode": "301",
+      "source": "TN THPT 2021 · Mã 301 · Phần I · Câu 2",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2021-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Sau Hiệp định Genève, hai miền tạm thời bị chia cắt. Miền Bắc được giải phóng trong khi miền Nam tiếp tục đấu tranh.",
+      "relatedEventId": "e17",
+      "periodId": "p5",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 13",
+        "CTST": "Lịch sử 12 · Bài 13",
+        "CD": "Lịch sử 12 · Bài 12"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q21-I-03",
+      "type": "mcq",
+      "number": 3,
+      "question": "Một trong những biện pháp về giáo dục nhằm xây dựng chế độ mới ở Việt Nam những năm 1945-1946 là",
+      "options": [
+        "kêu gọi nhân dân tham gia xóa mù chữ.",
+        "mở rộng các hoạt động kinh tế đối ngoại.",
+        "cải cách và mở cửa nền kinh tế.",
+        "đẩy mạnh hội nhập kinh tế khu vực."
+      ],
+      "answer": 0,
+      "examYear": 2021,
+      "examCode": "301",
+      "source": "TN THPT 2021 · Mã 301 · Phần I · Câu 3",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2021-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Phong trào Bình dân học vụ huy động người biết chữ dạy người chưa biết chữ, trực tiếp giải quyết nạn dốt sau ngày độc lập.",
+      "relatedEventId": "e31",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q21-I-04",
+      "type": "mcq",
+      "number": 4,
+      "question": "Lực lượng vũ trang được xây dựng ở Việt Nam trong giai đoạn 1939-1945 là",
+      "options": [
+        "Việt Nam Quang phục hội.",
+        "Trung đội Cứu quốc quân III.",
+        "Mặt trận Dân chủ Đông Dương.",
+        "Mặt trận Tổ quốc Việt Nam."
+      ],
+      "answer": 1,
+      "examYear": 2021,
+      "examCode": "301",
+      "source": "TN THPT 2021 · Mã 301 · Phần I · Câu 4",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2021-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Trung đội Cứu quốc quân III thành lập năm 1944 ở Tuyên Quang, trong quá trình chuẩn bị lực lượng cho tổng khởi nghĩa.",
+      "relatedEventId": "e46",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q21-I-05",
+      "type": "mcq",
+      "number": 5,
+      "question": "Về chính trị, trong những năm 1951-1953, ở Việt Nam diễn ra sự kiện nào sau đây?",
+      "options": [
+        "Đại hội đại biểu lần thứ II của Đảng Cộng sản Đông Dương.",
+        "Chiến dịch giải phóng Huế – Đà Nẵng.",
+        "Quân giải phóng miền Nam ra đời.",
+        "Cuộc Tổng tiến công và nổi dậy Xuân Mậu Thân."
+      ],
+      "answer": 0,
+      "examYear": 2021,
+      "examCode": "301",
+      "source": "TN THPT 2021 · Mã 301 · Phần I · Câu 5",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2021-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Đại hội II diễn ra tháng 2/1951 tại Tuyên Quang. Đảng ra hoạt động công khai ở Việt Nam với tên Đảng Lao động Việt Nam.",
+      "relatedEventId": "e15",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q21-I-06",
+      "type": "mcq",
+      "number": 6,
+      "question": "Nội dung nào sau đây thuộc lĩnh vực văn hóa trong cuộc vận động Duy tân ở Việt Nam do Phan Châu Trinh khởi xướng đầu thế kỉ XX?",
+      "options": [
+        "Mở rộng diện tích trồng lúa.",
+        "Vận động cải cách trang phục.",
+        "Phổ cập giáo dục trung học.",
+        "Tiến hành khai thác mỏ than."
+      ],
+      "answer": 1,
+      "examYear": 2021,
+      "examCode": "301",
+      "source": "TN THPT 2021 · Mã 301 · Phần I · Câu 6",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2021-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Thay đổi trang phục và nếp sống là biểu hiện của chủ trương bài trừ hủ tục, chấn hưng văn hóa trong phong trào Duy tân.",
+      "relatedEventId": "e45",
+      "periodId": "p5",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 12 (liên hệ)",
+        "CTST": "Lịch sử 12 · Bài 12 (liên hệ)",
+        "CD": "Lịch sử 12 · Bài 12 (liên hệ)"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q22-I-01",
+      "type": "mcq",
+      "number": 1,
+      "question": "Năm 1941, Hội nghị lần thứ 8 Ban Chấp hành Trung ương Đảng Cộng sản Đông Dương chủ trương giúp đỡ việc lập mặt trận ở nước nào sau đây?",
+      "options": [
+        "Lào.",
+        "Thụy Điển.",
+        "Na Uy.",
+        "Thụy Sĩ."
+      ],
+      "answer": 0,
+      "examYear": 2022,
+      "examCode": "301",
+      "source": "TN THPT 2022 · Mã 301 · Phần I · Câu 1",
+      "sourceUrl": "https://dethi.edu.vn/bo-24-de-thi-lich-su-thpt-quoc-gia-2022-co-dap-an-29939/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Hội nghị chủ trương giải quyết vấn đề dân tộc trong phạm vi từng nước Đông Dương, giúp Lào và Campuchia lập mặt trận riêng.",
+      "relatedEventId": "e10",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q22-I-03",
+      "type": "mcq",
+      "number": 3,
+      "question": "Nội dung của kế hoạch Nava do thực dân Pháp triển khai ở Việt Nam trong những năm 1953 - 1954 thuộc lĩnh vực nào sau đây?",
+      "options": [
+        "Văn hóa.",
+        "Giáo dục.",
+        "Y tế.",
+        "Quân sự."
+      ],
+      "answer": 3,
+      "examYear": 2022,
+      "examCode": "301",
+      "source": "TN THPT 2022 · Mã 301 · Phần I · Câu 3",
+      "sourceUrl": "https://dethi.edu.vn/bo-24-de-thi-lich-su-thpt-quoc-gia-2022-co-dap-an-29939/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Nava dự kiến tập trung binh lực và giành lại thế chủ động trên chiến trường. Thất bại ở Điện Biên Phủ khiến kế hoạch này phá sản.",
+      "relatedEventId": "e16",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q22-I-04",
+      "type": "mcq",
+      "number": 4,
+      "question": "Đầu năm 1975, quân dân miền Nam Việt Nam giành được thắng lợi trong chiến dịch nào sau đây?",
+      "options": [
+        "Thượng Lào.",
+        "Bắc Lào.",
+        "Trung Lào.",
+        "Phước Long."
+      ],
+      "answer": 3,
+      "examYear": 2022,
+      "examCode": "301",
+      "source": "TN THPT 2022 · Mã 301 · Phần I · Câu 4",
+      "sourceUrl": "https://dethi.edu.vn/bo-24-de-thi-lich-su-thpt-quoc-gia-2022-co-dap-an-29939/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Phước Long được giải phóng ngày 6/1/1975. Thắng lợi này giúp đánh giá khả năng can thiệp trở lại của quân Mỹ.",
+      "relatedEventId": "e51",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q22-I-08",
+      "type": "mcq",
+      "number": 8,
+      "question": "Trong những năm 20 của thế kỉ XX, phần lớn học viên tham gia các lớp đào tạo cán bộ của Nguyễn Ái Quốc ở Quảng Châu (Trung Quốc) là",
+      "options": [
+        "nông dân.",
+        "thanh niên, trí thức.",
+        "địa chủ phong kiến.",
+        "đại tư sản."
+      ],
+      "answer": 1,
+      "examYear": 2022,
+      "examCode": "301",
+      "source": "TN THPT 2022 · Mã 301 · Phần I · Câu 8",
+      "sourceUrl": "https://dethi.edu.vn/bo-24-de-thi-lich-su-thpt-quoc-gia-2022-co-dap-an-29939/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Các lớp huấn luyện thu hút nhiều thanh niên yêu nước và trí thức. Sau khi về nước, họ xây dựng cơ sở và truyền bá lý luận cách mạng.",
+      "relatedEventId": "e34",
+      "periodId": "p6",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 16",
+        "CTST": "Lịch sử 12 · Bài 15",
+        "CD": "Lịch sử 12 · Bài 15"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q22-I-09",
+      "type": "mcq",
+      "number": 9,
+      "question": "Trong những năm 1951 - 1953, phong trào nào sau đây diễn ra ở Việt Nam?",
+      "options": [
+        "Thi đua yêu nước.",
+        "Phá kho thóc Nhật.",
+        "Diệt phát xít Đức.",
+        "Chống dịch Covid-19."
+      ],
+      "answer": 0,
+      "examYear": 2022,
+      "examCode": "301",
+      "source": "TN THPT 2022 · Mã 301 · Phần I · Câu 9",
+      "sourceUrl": "https://dethi.edu.vn/bo-24-de-thi-lich-su-thpt-quoc-gia-2022-co-dap-an-29939/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Lời kêu gọi thi đua ái quốc năm 1948 thúc đẩy sản xuất và chiến đấu. Đại hội chiến sĩ thi đua, cán bộ gương mẫu toàn quốc lần thứ nhất diễn ra năm 1952.",
+      "relatedEventId": "e48",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q22-I-10",
+      "type": "mcq",
+      "number": 10,
+      "question": "Nội dung nào sau đây là đường lối đổi mới về chính trị của Đảng Cộng sản Việt Nam đề ra từ năm 1986?",
+      "options": [
+        "Xây dựng Nhà nước pháp quyền xã hội chủ nghĩa.",
+        "Chỉ phát triển công nghiệp nhẹ.",
+        "Duy trì nền kinh tế kế hoạch, tập trung, bao cấp.",
+        "Chỉ phát triển kinh tế tập thể."
+      ],
+      "answer": 0,
+      "examYear": 2022,
+      "examCode": "301",
+      "source": "TN THPT 2022 · Mã 301 · Phần I · Câu 10",
+      "sourceUrl": "https://dethi.edu.vn/bo-24-de-thi-lich-su-thpt-quoc-gia-2022-co-dap-an-29939/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Xây dựng nhà nước pháp quyền thuộc đổi mới hệ thống chính trị. Ba phương án còn lại đều liên quan tới tổ chức nền kinh tế.",
+      "relatedEventId": "e23",
+      "periodId": "p4",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 10",
+        "CTST": "Lịch sử 12 · Bài 10",
+        "CD": "Lịch sử 12 · Bài 10"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q23-I-01",
+      "type": "mcq",
+      "number": 1,
+      "question": "Trong giai đoạn 1941-1945, cách mạng Việt Nam thực hiện nhiệm vụ nào sau đây?",
+      "options": [
+        "Hiện đại hóa xã hội chủ nghĩa.",
+        "Công nghiệp hóa xã hội chủ nghĩa.",
+        "Xây dựng lực lượng vũ trang.",
+        "Tiến hành điện khí hóa nông thôn."
+      ],
+      "answer": 2,
+      "examYear": 2023,
+      "examCode": "310",
+      "source": "TN THPT 2023 · Mã 310 · Phần I · Câu 1",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2023-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Việc xây dựng Cứu quốc quân và Đội Việt Nam Tuyên truyền Giải phóng quân là các bước chuẩn bị về quân sự cho khởi nghĩa.",
+      "relatedEventId": "e10",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q23-I-03",
+      "type": "mcq",
+      "number": 3,
+      "question": "Theo Hiệp định Sơ bộ (6-3-1946), quân đội nước nào sau đây được ra miền Bắc Việt Nam thay quân Trung Hoa Dân quốc làm nhiệm vụ giải giáp quân Nhật?",
+      "options": [
+        "Italia.",
+        "Hà Lan.",
+        "Thụy Điển.",
+        "Pháp."
+      ],
+      "answer": 3,
+      "examYear": 2023,
+      "examCode": "310",
+      "source": "TN THPT 2023 · Mã 310 · Phần I · Câu 3",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2023-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Việt Nam chấp thuận cho một số quân Pháp ra Bắc có thời hạn, tạo điều kiện đẩy quân Trung Hoa Dân quốc về nước và kéo dài thời gian hòa hoãn.",
+      "relatedEventId": "e13",
+      "periodId": "p5",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 13",
+        "CTST": "Lịch sử 12 · Bài 13",
+        "CD": "Lịch sử 12 · Bài 12"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q23-I-05",
+      "type": "mcq",
+      "number": 5,
+      "question": "Một trong những chiến thắng của quân dân miền Nam Việt Nam chống chiến lược Chiến tranh đặc biệt của đế quốc Mĩ (1961-1965) là",
+      "options": [
+        "Thượng Lào.",
+        "Trung Lào.",
+        "Thà Khẹt.",
+        "An Lão."
+      ],
+      "answer": 3,
+      "examYear": 2023,
+      "examCode": "310",
+      "source": "TN THPT 2023 · Mã 310 · Phần I · Câu 5",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2023-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Trận An Lão tại Bình Định cuối năm 1964 thuộc giai đoạn đánh bại Chiến tranh đặc biệt. Ba địa danh còn lại gắn với chiến trường Lào.",
+      "relatedEventId": "e49",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q23-I-06",
+      "type": "mcq",
+      "number": 6,
+      "question": "Theo quyết định của Hội nghị Ianta (tháng 2-1945), quân đội nước nào sau đây chiếm đóng Nhật Bản?",
+      "options": [
+        "Pêru.",
+        "Mĩ.",
+        "Áchentina.",
+        "Braxin."
+      ],
+      "answer": 1,
+      "examYear": 2023,
+      "examCode": "310",
+      "source": "TN THPT 2023 · Mã 310 · Phần I · Câu 6",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2023-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Sau chiến tranh, quân đội Mỹ đảm nhiệm việc chiếm đóng Nhật Bản. Câu hỏi kiểm tra phần phân chia phạm vi ảnh hưởng ở châu Á.",
+      "relatedEventId": "e01",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q23-I-09",
+      "type": "mcq",
+      "number": 9,
+      "question": "Phong trào Đồng khởi (1959-1960) ở Việt Nam dẫn đến sự ra đời của",
+      "options": [
+        "Nhà xuất bản tiến bộ Nam Đồng thư xã.",
+        "Hội Liên hiệp các dân tộc bị áp bức ở Á Đông.",
+        "tổ chức Việt Nam Quang phục hội.",
+        "Mặt trận Dân tộc giải phóng miền Nam Việt Nam."
+      ],
+      "answer": 3,
+      "examYear": 2023,
+      "examCode": "310",
+      "source": "TN THPT 2023 · Mã 310 · Phần I · Câu 9",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2023-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Mặt trận được thành lập ngày 20/12/1960 tại Tây Ninh để tập hợp các lực lượng đấu tranh ở miền Nam.",
+      "relatedEventId": "e18",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q23-I-11",
+      "type": "mcq",
+      "number": 11,
+      "question": "Nội dung nào sau đây là một trong những biểu hiện của xu thế hòa hoãn Đông-Tây vào đầu những năm 70 của thế kỉ XX?",
+      "options": [
+        "Liên Xô và Mĩ tiến hành những cuộc gặp cấp cao.",
+        "Pháp rút quân đội khỏi tất cả các nước thuộc địa.",
+        "Anh rút quân đội khỏi tất cả các nước thuộc địa.",
+        "Mĩ giải thể tất cả các tổ chức quân sự trên thế giới."
+      ],
+      "answer": 0,
+      "examYear": 2023,
+      "examCode": "310",
+      "source": "TN THPT 2023 · Mã 310 · Phần I · Câu 11",
+      "sourceUrl": "https://situ.ap.vn/de-thi-va-dap-an-chinh-thuc-mon-lich-su-ky-thi-tot-nghiep-thpt-nam-2023-bo-gddt/",
+      "passage": "",
+      "citation": "",
+      "explanation": "Đối thoại thượng đỉnh dẫn tới các thỏa thuận hạn chế vũ khí chiến lược năm 1972. Hòa hoãn diễn ra trước khi Chiến tranh lạnh chấm dứt.",
+      "relatedEventId": "e07",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q24-I-02",
+      "type": "mcq",
+      "number": 2,
+      "question": "Trong năm đầu sau Cách mạng tháng Tám (1945), nhân dân Việt Nam tham gia phong trào nào sau đây?",
+      "options": [
+        "Đòi Áo rút quân về nước.",
+        "Chống phân biệt chủng tộc.",
+        "Chống biến đổi khí hậu.",
+        "Xóa nạn mù chữ."
+      ],
+      "answer": 3,
+      "examYear": 2024,
+      "examCode": "301",
+      "source": "TN THPT 2024 · Mã 301 · Phần I · Câu 2",
+      "sourceUrl": "https://giaoan123.com/thpt2024/lich-su/301",
+      "passage": "",
+      "citation": "",
+      "explanation": "Ngày 8/9/1945, Chính phủ lập Nha Bình dân học vụ. Nhiều lớp bình dân mở ở làng xóm để phổ cập chữ Quốc ngữ.",
+      "relatedEventId": "e31",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q24-I-04",
+      "type": "mcq",
+      "number": 4,
+      "question": "Trong giai đoạn 1939 – 1945, nhân dân Việt Nam có hoạt động nào sau đây?",
+      "options": [
+        "Yêu cầu Mĩ bồi thường chiến tranh.",
+        "Mở chiến dịch Huế – Đà Nẵng.",
+        "Xây dựng Khu giải phóng Việt Bắc.",
+        "Gia nhập tổ chức Liên hợp quốc."
+      ],
+      "answer": 2,
+      "examYear": 2024,
+      "examCode": "301",
+      "source": "TN THPT 2024 · Mã 301 · Phần I · Câu 4",
+      "sourceUrl": "https://giaoan123.com/thpt2024/lich-su/301",
+      "passage": "",
+      "citation": "",
+      "explanation": "Khu giải phóng Việt Bắc ra đời tháng 6/1945, tạo căn cứ cho tổng khởi nghĩa. Chiến dịch Huế – Đà Nẵng diễn ra năm 1975.",
+      "relatedEventId": "e47",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q24-I-05",
+      "type": "mcq",
+      "number": 5,
+      "question": "Đầu năm 1930, Hội nghị hợp nhất các tổ chức cộng sản do Nguyễn Ái Quốc chủ trì có quyết định nào sau đây?",
+      "options": [
+        "Phát động phong trào Đông du.",
+        "Thành lập Đảng Cộng sản Việt Nam.",
+        "Thành lập chi bộ cộng sản ở Liên Xô.",
+        "Phát động phong trào phá “ấp chiến lược”."
+      ],
+      "answer": 1,
+      "examYear": 2024,
+      "examCode": "301",
+      "source": "TN THPT 2024 · Mã 301 · Phần I · Câu 5",
+      "sourceUrl": "https://giaoan123.com/thpt2024/lich-su/301",
+      "passage": "",
+      "citation": "",
+      "explanation": "Hội nghị ở Hương Cảng thống nhất các tổ chức cộng sản thành một đảng và thông qua các văn kiện cương lĩnh đầu tiên.",
+      "relatedEventId": "e09",
+      "periodId": "p6",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 16",
+        "CTST": "Lịch sử 12 · Bài 15",
+        "CD": "Lịch sử 12 · Bài 15"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q24-I-06",
+      "type": "mcq",
+      "number": 6,
+      "question": "Thắng lợi nào sau đây của quân dân Việt Nam buộc Mĩ phải kí Hiệp định Pari (1973)?",
+      "options": [
+        "Phong trào “Tuần lễ vàng”.",
+        "Trận “Điện Biên Phủ trên không”.",
+        "Hoàn thành phổ cập giáo dục cao đẳng.",
+        "Hoàn thành phổ cập giáo dục đại học."
+      ],
+      "answer": 1,
+      "examYear": 2024,
+      "examCode": "301",
+      "source": "TN THPT 2024 · Mã 301 · Phần I · Câu 6",
+      "sourceUrl": "https://giaoan123.com/thpt2024/lich-su/301",
+      "passage": "",
+      "citation": "",
+      "explanation": "Cuộc tập kích bằng B-52 vào Hà Nội, Hải Phòng và một số nơi khác cuối năm 1972 bị đẩy lùi. Đàm phán được nối lại vào tháng 1/1973.",
+      "relatedEventId": "e19",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q24-I-09",
+      "type": "mcq",
+      "number": 9,
+      "question": "Trong cuộc chiến đấu chống chiến lược Chiến tranh đặc biệt (1961 – 1965) của đế quốc Mĩ, quân dân miền Nam Việt Nam giành được thắng lợi nào sau đây?",
+      "options": [
+        "Him Lam.",
+        "Độc Lập.",
+        "Ấp Bắc.",
+        "Bản Kéo."
+      ],
+      "answer": 2,
+      "examYear": 2024,
+      "examCode": "301",
+      "source": "TN THPT 2024 · Mã 301 · Phần I · Câu 9",
+      "sourceUrl": "https://giaoan123.com/thpt2024/lich-su/301",
+      "passage": "",
+      "citation": "",
+      "explanation": "Ấp Bắc diễn ra ngày 2/1/1963 ở Mỹ Tho. Him Lam, Độc Lập và Bản Kéo là các cứ điểm ở Điện Biên Phủ năm 1954.",
+      "relatedEventId": "e32",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q24-I-10",
+      "type": "mcq",
+      "number": 10,
+      "question": "Trong cuộc chiến tranh xâm lược Đông Dương (1945 – 1954), thực dân Pháp có hoạt động nào sau đây?",
+      "options": [
+        "Hợp tác chặt chẽ với Cuba.",
+        "Gia nhập Hội đồng tương trợ kinh tế.",
+        "Hợp tác chặt chẽ với Liên Xô.",
+        "Tiến công lên căn cứ địa Việt Bắc."
+      ],
+      "answer": 3,
+      "examYear": 2024,
+      "examCode": "301",
+      "source": "TN THPT 2024 · Mã 301 · Phần I · Câu 10",
+      "sourceUrl": "https://giaoan123.com/thpt2024/lich-su/301",
+      "passage": "",
+      "citation": "",
+      "explanation": "Pháp tiến công lên Việt Bắc thu đông 1947 nhằm tiêu diệt cơ quan đầu não kháng chiến và lực lượng chủ lực của Việt Nam.",
+      "relatedEventId": "e33",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-01",
+      "type": "mcq",
+      "number": 1,
+      "question": "Năm 1945, quyết định của hội nghị nào sau đây góp phần tạo ra khuôn khổ của trật tự thế giới mới sau Chiến tranh thế giới thứ hai?",
+      "options": [
+        "Hội nghị Ba-li.",
+        "Hội nghị I-an-ta.",
+        "Hội nghị Pa-ri.",
+        "Hội nghị Giơ-ne-vơ."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 1",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Ba cường quốc dự Hội nghị Ianta đã thống nhất nhiều vấn đề về tổ chức thế giới sau chiến tranh. Những quyết định đó góp phần đặt khuôn khổ cho trật tự hai cực.",
+      "relatedEventId": "e01",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-02",
+      "type": "mcq",
+      "number": 2,
+      "question": "Tổ chức nào sau đây được thành lập (1945) với mục tiêu duy trì hòa bình và an ninh quốc tế?",
+      "options": [
+        "Tổ chức Hiệp ước Bắc Đại Tây Dương.",
+        "Hiệp hội Đông Nam Á.",
+        "Tổ chức Hiệp ước Vác-sa-va.",
+        "Liên hợp quốc."
+      ],
+      "answer": 3,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 2",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Hiến chương Liên hợp quốc có hiệu lực ngày 24/10/1945. Mục đích hàng đầu của tổ chức là duy trì hòa bình và an ninh quốc tế.",
+      "relatedEventId": "e02",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 1",
+        "CTST": "Lịch sử 12 · Bài 1",
+        "CD": "Lịch sử 12 · Bài 1"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-03",
+      "type": "mcq",
+      "number": 3,
+      "question": "Nội dung nào sau đây là thách thức của Cộng đồng ASEAN sau năm 2015?",
+      "options": [
+        "Tình trạng ô nhiễm môi trường gia tăng.",
+        "Sự tương đồng về văn hóa.",
+        "Một số nước chưa giành được độc lập.",
+        "Chưa có sự hợp tác nội khối."
+      ],
+      "answer": 0,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 3",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Ô nhiễm môi trường có thể vượt qua biên giới từng nước, đòi hỏi phối hợp toàn khu vực. ASEAN đã có cơ chế hợp tác từ trước năm 2015.",
+      "relatedEventId": "e06",
+      "periodId": "p2",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 5",
+        "CTST": "Lịch sử 12 · Bài 5",
+        "CD": "Lịch sử 12 · Bài 5"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-04",
+      "type": "mcq",
+      "number": 4,
+      "question": "Quá trình chuẩn bị cho cách mạng giải phóng dân tộc trong những năm 1941 – 1945, thực tiễn cuộc kháng chiến chống thực dân Pháp (1945 – 1954) và thực tiễn cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975) của Việt Nam không có điểm tương đồng nào sau đây?",
+      "options": [
+        "Xuất phát điểm khó khăn do thế và lực thua kém đối phương trên nhiều phương diện.",
+        "Tiến trình cách mạng có sự tác động của hội nghị quốc tế trong Trật tự hai cực, hai phe.",
+        "Có sự chuyển hóa lực lượng, tạo nên sức mạnh tổng hợp để giành thắng lợi quyết định.",
+        "Có Đảng lãnh đạo, giành thắng lợi từng bước, hướng đến mục tiêu độc lập và thống nhất."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 4",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Giai đoạn chuẩn bị khởi nghĩa 1941–1945 bắt đầu trước khi trật tự hai cực được xác lập. Điều kiện quốc tế nêu ở B không chung cho cả ba giai đoạn.",
+      "relatedEventId": "e10",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-05",
+      "type": "mcq",
+      "number": 5,
+      "question": "Trong việc thực thi chủ quyền trên Biển Đông, năm 2007, Chính phủ Việt Nam quyết định thành lập",
+      "options": [
+        "thị trấn Trường Sa.",
+        "chiến khu Việt Bắc.",
+        "Mặt trận Liên Việt.",
+        "Mặt trận Việt Minh."
+      ],
+      "answer": 0,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 5",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Nghị định 65/2007/NĐ-CP thành lập thị trấn Trường Sa và hai xã ở huyện Trường Sa, Khánh Hòa. Các tổ chức còn lại có từ trước năm 1954.",
+      "relatedEventId": "e22",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 9",
+        "CTST": "Lịch sử 12 · Bài 9",
+        "CD": "Lịch sử 12 · Bài 9"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-06",
+      "type": "mcq",
+      "number": 6,
+      "question": "Nội dung nào sau đây là nguyên nhân chủ quan dẫn đến thắng lợi của Cách mạng tháng Tám năm 1945 ở Việt Nam?",
+      "options": [
+        "Có sự ủng hộ to lớn của các nước xã hội chủ nghĩa.",
+        "Phát xít Nhật tuyên bố đầu hàng quân Đồng minh.",
+        "Phát xít Đức chưa kịp tiến quân vào Đông Dương.",
+        "Lực lượng cách mạng được xây dựng và rèn luyện."
+      ],
+      "answer": 3,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 6",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Lực lượng chính trị và vũ trang được xây dựng qua nhiều năm là yếu tố chủ quan. Việc Nhật đầu hàng Đồng minh là điều kiện khách quan.",
+      "relatedEventId": "e11",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-07",
+      "type": "mcq",
+      "number": 7,
+      "question": "Nội dung nào sau đây là thành tựu cơ bản của công cuộc Đổi mới ở Việt Nam (từ năm 1986 đến nay)?",
+      "options": [
+        "Hoàn thành công nghiệp hóa trước thời hạn.",
+        "Đời sống nhân dân từng bước được nâng cao.",
+        "Phóng thành công tàu vũ trụ có người lái.",
+        "Trở thành cường quốc công nghiệp ở châu Á."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 7",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Thu nhập, khả năng tiếp cận giáo dục và y tế được cải thiện qua quá trình Đổi mới. Các phương án khác nêu thành tựu vượt thực tế.",
+      "relatedEventId": "e37",
+      "periodId": "p4",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 11",
+        "CTST": "Lịch sử 12 · Bài 11",
+        "CD": "Lịch sử 12 · Bài 11"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-08",
+      "type": "mcq",
+      "number": 8,
+      "question": "Cuộc khởi nghĩa Lam Sơn thắng lợi (1427) đưa tới sự thành lập triều đại nào sau đây?",
+      "options": [
+        "Nhà Lê sơ.",
+        "Nhà Trần.",
+        "Nhà Nguyễn.",
+        "Nhà Hồ."
+      ],
+      "answer": 0,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 8",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Cuộc khởi nghĩa kết thúc thắng lợi năm 1427. Lê Lợi lên ngôi năm 1428, mở đầu thời Lê sơ.",
+      "relatedEventId": "e38",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 11 · Bài 8",
+        "CTST": "Lịch sử 11 · Bài 8",
+        "CD": "Lịch sử 11 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-09",
+      "type": "mcq",
+      "number": 9,
+      "question": "Năm 1285, quân dân Đại Việt đánh bại thế lực ngoại xâm nào sau đây đến từ phương Bắc?",
+      "options": [
+        "Quân Tây Ban Nha.",
+        "Quân Xiêm.",
+        "Quân Nguyên.",
+        "Quân Anh."
+      ],
+      "answer": 2,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 9",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Năm 1285 là lần thứ hai nhà Trần kháng chiến chống quân Mông – Nguyên. Quân xâm lược trong lần này thuộc triều Nguyên.",
+      "relatedEventId": "e39",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 11 · Bài 7",
+        "CTST": "Lịch sử 11 · Bài 7",
+        "CD": "Lịch sử 11 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-10",
+      "type": "mcq",
+      "number": 10,
+      "question": "Lãnh đạo công cuộc Đổi mới ở Việt Nam (từ năm 1986 đến nay) là",
+      "options": [
+        "Đảng Cộng sản Đông Dương.",
+        "Đảng Cộng sản Việt Nam.",
+        "Đảng Lao động Việt Nam.",
+        "Mặt trận Liên Việt."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 10",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Từ Đại hội IV năm 1976, Đảng mang tên Đảng Cộng sản Việt Nam. Đại hội VI đề ra đường lối Đổi mới năm 1986.",
+      "relatedEventId": "e23",
+      "periodId": "p4",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 10",
+        "CTST": "Lịch sử 12 · Bài 10",
+        "CD": "Lịch sử 12 · Bài 10"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-11",
+      "type": "mcq",
+      "number": 11,
+      "question": "Năm 1954, quân dân Việt Nam giành thắng lợi trong chiến dịch",
+      "options": [
+        "Đường 14 – Phước Long.",
+        "Hồ Chí Minh.",
+        "Huế – Đà Nẵng.",
+        "Điện Biên Phủ."
+      ],
+      "answer": 3,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 11",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Chiến dịch Điện Biên Phủ kết thúc ngày 7/5/1954. Ba chiến dịch còn lại đều gắn với giai đoạn 1974–1975.",
+      "relatedEventId": "e16",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-12",
+      "type": "mcq",
+      "number": 12,
+      "question": "Ở Việt Nam, ngày 25 – 8 – 1945, địa phương nào sau đây giành được chính quyền?",
+      "options": [
+        "Hà Nội.",
+        "Bắc Giang.",
+        "Hà Tiên.",
+        "Sài Gòn."
+      ],
+      "answer": 3,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 12",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Hà Nội giành chính quyền ngày 19/8, Huế ngày 23/8 và Sài Gòn ngày 25/8. Bắc Giang thuộc nhóm giành chính quyền sớm ngày 18/8.",
+      "relatedEventId": "e11",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 6",
+        "CTST": "Lịch sử 12 · Bài 6",
+        "CD": "Lịch sử 12 · Bài 6"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-13",
+      "type": "mcq",
+      "number": 13,
+      "question": "Ngày 19 – 12 – 1946, Chủ tịch Hồ Chí Minh ra Lời kêu gọi toàn quốc kháng chiến; Tháng 2 – 1951, Đại hội đại biểu lần thứ II của Đảng xác định một trong những nhiệm vụ cơ bản của cách mạng là xóa bỏ tàn tích phong kiến, làm cho người cày có ruộng; Tháng 9 – 1960, Đại hội đại biểu toàn quốc lần thứ III của Đảng chủ trương thực hiện đồng thời hai nhiệm vụ chiến lược ở hai miền Nam – Bắc. Những sự kiện trên cho thấy:",
+      "options": [
+        "Bắt đầu từ Đại hội II của Đảng, nhiệm vụ dân chủ được nâng lên ngang hàng nhiệm vụ dân tộc.",
+        "Trong bối cảnh chiến tranh, Đảng chủ trương hoàn thành đồng thời nhiệm vụ dân tộc và dân chủ.",
+        "Đảng xác định xây dựng và bảo vệ Tổ quốc là nhiệm vụ xuyên suốt trong tiến trình cách mạng.",
+        "Từ năm 1946, Đảng nhấn mạnh chủ trương vừa kháng chiến, vừa xây dựng chủ nghĩa xã hội."
+      ],
+      "answer": 2,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 13",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Các chủ trương gắn việc kháng chiến với xây dựng đất nước và cải thiện đời sống. Nhiệm vụ cụ thể thay đổi theo địa bàn và từng giai đoạn.",
+      "relatedEventId": "e14",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 7",
+        "CTST": "Lịch sử 12 · Bài 7",
+        "CD": "Lịch sử 12 · Bài 7"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-14",
+      "type": "mcq",
+      "number": 14,
+      "question": "Nội dung nào sau đây phản ánh đúng sự sáng tạo của Nguyễn Ái Quốc trong quá trình xây dựng lí luận cách mạng giải phóng dân tộc Việt Nam những năm 20 của thế kỉ XX?",
+      "options": [
+        "Xác định lực lượng cách mạng trên cơ sở nhận thức về tính chất xã hội Việt Nam.",
+        "Thành lập tổ chức tiền cộng sản khi công nhân Việt Nam đã có chính đảng lãnh đạo.",
+        "Xác định giai cấp công nhân và giai cấp nông dân là lực lượng của cuộc cách mạng.",
+        "Khẳng định sự cần thiết phải có tổ chức quốc tế để dẫn dắt phong trào cách mạng."
+      ],
+      "answer": 0,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 14",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "Hồ Chí Minh tiếp thu và vận dụng sáng tạo chủ nghĩa Mác – Lênin trong hoàn cảnh Việt Nam. Sự kết hợp lý luận này với phong trào công nhân và phong trào yêu nước tạo cơ sở cho sự ra đời một chính đảng vô sản kiểu mới ở một nước thuộc địa.",
+      "citation": "Lược theo Lê Mậu Hãn, Sức mạnh dân tộc của cách mạng Việt Nam dưới ánh sáng tư tưởng Hồ Chí Minh, NXB Chính trị quốc gia Sự thật, 2017, tr. 330.",
+      "explanation": "Xuất phát từ mâu thuẫn dân tộc ở một nước thuộc địa, Nguyễn Ái Quốc chủ trương đoàn kết rộng rãi lực lượng yêu nước trên nền tảng công nông.",
+      "relatedEventId": "e34",
+      "periodId": "p6",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 16",
+        "CTST": "Lịch sử 12 · Bài 15",
+        "CD": "Lịch sử 12 · Bài 15"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-15",
+      "type": "mcq",
+      "number": 15,
+      "question": "Theo đoạn tư liệu trên, Nguyễn Ái Quốc – Hồ Chí Minh là người sáng lập tổ chức nào sau đây?",
+      "options": [
+        "Việt Nam Quang phục hội.",
+        "Đảng Cộng sản Việt Nam.",
+        "Việt Nam Độc lập Đồng minh.",
+        "Đông Dương Cộng sản đảng."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 15",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "Hồ Chí Minh tiếp thu và vận dụng sáng tạo chủ nghĩa Mác – Lênin trong hoàn cảnh Việt Nam. Sự kết hợp lý luận này với phong trào công nhân và phong trào yêu nước tạo cơ sở cho sự ra đời một chính đảng vô sản kiểu mới ở một nước thuộc địa.",
+      "citation": "Lược theo Lê Mậu Hãn, Sức mạnh dân tộc của cách mạng Việt Nam dưới ánh sáng tư tưởng Hồ Chí Minh, NXB Chính trị quốc gia Sự thật, 2017, tr. 330.",
+      "explanation": "Tư liệu nói đến một chính đảng vô sản kiểu mới. Nguyễn Ái Quốc chủ trì Hội nghị thành lập Đảng Cộng sản Việt Nam đầu năm 1930.",
+      "relatedEventId": "e09",
+      "periodId": "p6",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 16",
+        "CTST": "Lịch sử 12 · Bài 15",
+        "CD": "Lịch sử 12 · Bài 15"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-16",
+      "type": "mcq",
+      "number": 16,
+      "question": "“Đảng vô sản kiểu mới” ở Việt Nam do Nguyễn Ái Quốc sáng lập là sản phẩm của sự kết hợp giữa phong trào công nhân, phong trào yêu nước và",
+      "options": [
+        "phong trào Duy tân.",
+        "trào lưu Triết học Ánh sáng.",
+        "phong trào Đông du.",
+        "chủ nghĩa Mác – Lê-nin."
+      ],
+      "answer": 3,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 16",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "Hồ Chí Minh tiếp thu và vận dụng sáng tạo chủ nghĩa Mác – Lênin trong hoàn cảnh Việt Nam. Sự kết hợp lý luận này với phong trào công nhân và phong trào yêu nước tạo cơ sở cho sự ra đời một chính đảng vô sản kiểu mới ở một nước thuộc địa.",
+      "citation": "Lược theo Lê Mậu Hãn, Sức mạnh dân tộc của cách mạng Việt Nam dưới ánh sáng tư tưởng Hồ Chí Minh, NXB Chính trị quốc gia Sự thật, 2017, tr. 330.",
+      "explanation": "Chủ nghĩa Mác – Lênin là nền tảng lý luận kết hợp với phong trào công nhân và phong trào yêu nước Việt Nam.",
+      "relatedEventId": "e09",
+      "periodId": "p6",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 16",
+        "CTST": "Lịch sử 12 · Bài 15",
+        "CD": "Lịch sử 12 · Bài 15"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-17",
+      "type": "mcq",
+      "number": 17,
+      "question": "Đối với Việt Nam, thắng lợi của cuộc kháng chiến chống Mỹ, cứu nước (1954 – 1975) có ý nghĩa lịch sử nào sau đây?",
+      "options": [
+        "Cổ vũ phong trào đấu tranh giải phóng dân tộc ở châu Á và châu Phi.",
+        "Mở ra kỉ nguyên độc lập, thống nhất, cả nước đi lên chủ nghĩa xã hội.",
+        "Góp phần chiến thắng chủ nghĩa phát xít trên phạm vi toàn thế giới.",
+        "Xóa bỏ hoàn toàn những tàn dư của chế độ phong kiến ở Việt Nam."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 17",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Câu hỏi giới hạn ở ý nghĩa đối với Việt Nam. Thắng lợi năm 1975 mở ra thời kỳ độc lập, thống nhất và cả nước đi lên chủ nghĩa xã hội.",
+      "relatedEventId": "e21",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-18",
+      "type": "mcq",
+      "number": 18,
+      "question": "Hiệp hội các quốc gia Đông Nam Á ra đời trong bối cảnh nào sau đây?",
+      "options": [
+        "Cuộc Chiến tranh lạnh đang ảnh hưởng đến nhiều nước.",
+        "Cuộc chiến tranh xâm lược Việt Nam của Mỹ đã kết thúc.",
+        "Trật tự thế giới đa cực, nhiều trung tâm đã được thiết lập.",
+        "Trật tự thế giới hai cực I-an-ta đã sụp đổ hoàn toàn."
+      ],
+      "answer": 0,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 18",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "ASEAN ra đời năm 1967 khi Chiến tranh lạnh đang diễn ra. Trật tự hai cực chỉ chấm dứt vào đầu thập niên 1990.",
+      "relatedEventId": "e04",
+      "periodId": "p2",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 4",
+        "CTST": "Lịch sử 12 · Bài 4",
+        "CD": "Lịch sử 12 · Bài 4"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-19",
+      "type": "mcq",
+      "number": 19,
+      "question": "Nội dung nào sau đây phản ánh đúng về công cuộc Đổi mới ở Việt Nam trong giai đoạn 1986 – 1995?",
+      "options": [
+        "Cải cách chính trị mang tính đột phá, góp phần phát triển kinh tế.",
+        "Đảng thay đổi mô hình quản lí nhưng giữ nguyên mô hình kinh tế.",
+        "Tăng trưởng kinh tế đã tương xứng với khả năng, tiềm lực đất nước.",
+        "Nền kinh tế xuất hiện nhiều hình thức sở hữu về tư liệu sản xuất."
+      ],
+      "answer": 3,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 19",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Đổi mới chuyển dần từ cơ chế tập trung bao cấp sang nền kinh tế nhiều thành phần với nhiều hình thức sở hữu về tư liệu sản xuất.",
+      "relatedEventId": "e23",
+      "periodId": "p4",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 10",
+        "CTST": "Lịch sử 12 · Bài 10",
+        "CD": "Lịch sử 12 · Bài 10"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-20",
+      "type": "mcq",
+      "number": 20,
+      "question": "Đối với quốc tế, sự ra đời của Liên bang Cộng hòa xã hội chủ nghĩa Xô viết (1922) có ý nghĩa nào sau đây?",
+      "options": [
+        "Xóa bỏ được hệ thống thuộc địa của chủ nghĩa tư bản.",
+        "Làm cho Trật tự thế giới hai cực I-an-ta sụp đổ.",
+        "Làm cho Chính phủ lâm thời của Nga hoàng sụp đổ.",
+        "Cổ vũ phong trào đấu tranh cách mạng ở nhiều nước."
+      ],
+      "answer": 3,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 20",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Liên Xô ra đời có ảnh hưởng cổ vũ các phong trào cách mạng và giải phóng dân tộc, trong khi hệ thống thuộc địa vẫn còn tồn tại.",
+      "relatedEventId": "e40",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 11 · Bài 3",
+        "CTST": "Lịch sử 11 · Bài 3",
+        "CD": "Lịch sử 11 · Bài 3"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-21",
+      "type": "mcq",
+      "number": 21,
+      "question": "Năm 1967, quốc gia nào sau đây tham gia sáng lập Hiệp hội các quốc gia Đông Nam Á?",
+      "options": [
+        "Cu-ba.",
+        "Ma-lai-xi-a.",
+        "Ai Cập.",
+        "Mông Cổ."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 21",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Malaysia cùng Indonesia, Philippines, Singapore và Thái Lan ký Tuyên bố Bangkok năm 1967.",
+      "relatedEventId": "e04",
+      "periodId": "p2",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 4",
+        "CTST": "Lịch sử 12 · Bài 4",
+        "CD": "Lịch sử 12 · Bài 4"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-22",
+      "type": "mcq",
+      "number": 22,
+      "question": "Quốc gia nào sau đây ở Đông Nam Á đi theo con đường xã hội chủ nghĩa?",
+      "options": [
+        "Nhật Bản.",
+        "Thái Lan.",
+        "Việt Nam.",
+        "Hàn Quốc."
+      ],
+      "answer": 2,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 22",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Việt Nam là quốc gia Đông Nam Á đi theo con đường xã hội chủ nghĩa. Nhật Bản và Hàn Quốc thuộc Đông Á, còn Thái Lan theo chế độ quân chủ lập hiến.",
+      "relatedEventId": "e41",
+      "periodId": "p4",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 11 · Bài 4",
+        "CTST": "Lịch sử 11 · Bài 4",
+        "CD": "Lịch sử 11 · Bài 4"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-23",
+      "type": "mcq",
+      "number": 23,
+      "question": "Nhận định nào sau đây là đúng về quan hệ quốc tế trong thời kì Chiến tranh lạnh?",
+      "options": [
+        "Các nước vừa hợp tác, vừa đấu tranh trong bối cảnh thế giới đầy biến động.",
+        "Trật tự thế giới hai cực I-an-ta là nguồn gốc của cuộc Chiến tranh lạnh.",
+        "Liên Xô và Mỹ từ hậu thuẫn đến xung đột quân sự trực tiếp ở Đông Dương.",
+        "Các quốc gia cùng tồn tại, hợp tác và cạnh tranh theo sự sắp đặt của Liên hợp quốc."
+      ],
+      "answer": 0,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 23",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Thời kỳ Chiến tranh lạnh có đối đầu nhưng vẫn diễn ra thương lượng, thỏa thuận và hợp tác. Đó là lý do các cuộc gặp cấp cao có thể diễn ra giữa hai siêu cường.",
+      "relatedEventId": "e07",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-I-24",
+      "type": "mcq",
+      "number": 24,
+      "question": "Đầu thế kỉ XX, Phan Châu Trinh có hoạt động đối ngoại ở quốc gia nào sau đây?",
+      "options": [
+        "Hy Lạp.",
+        "Nam Phi.",
+        "Pháp.",
+        "Ca-na-đa."
+      ],
+      "answer": 2,
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần I · Câu 24",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "",
+      "citation": "",
+      "explanation": "Sau khi sang Pháp năm 1911, Phan Châu Trinh tiếp xúc với người Việt yêu nước và vận động dư luận tiến bộ Pháp.",
+      "relatedEventId": "e35",
+      "periodId": "p5",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 12",
+        "CTST": "Lịch sử 12 · Bài 12",
+        "CD": "Lịch sử 12 · Bài 12"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-II-01",
+      "type": "tf",
+      "number": 1,
+      "question": "Đọc thông tin và xác định từng nhận định đúng hay sai.",
+      "options": [
+        "Với Nghị quyết 15, Đảng đã chuyển từ phương châm đấu tranh chính trị là chủ yếu sang phương châm đẩy mạnh đấu tranh chính trị lên song song với đấu tranh vũ trang trên cả ba vùng chiến lược.",
+        "Đoạn tư liệu trên ghi nhận: “giải phóng miền Nam, bảo vệ miền Bắc, thống nhất nước nhà,...” là một nội dung trong Nghị quyết 15 của Đảng Lao động Việt Nam.",
+        "Nghị quyết 15 của Đảng đã đáp ứng được nguyện vọng tha thiết của đồng bào miền Nam muốn vùng lên đánh đổ chế độ Mỹ – Diệm.",
+        "Trong bối cảnh cách mạng miền Nam gặp khó khăn, Nghị quyết 15 của Đảng là nguyên nhân sâu xa làm bùng nổ phong trào Đồng khởi, mở đầu sự chuyển biến về thế và lực của cách mạng miền Nam."
+      ],
+      "answer": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần II · Câu 1",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "Tháng 1/1959, Trung ương Đảng xác định mục tiêu và phương pháp đấu tranh ở miền Nam, gắn việc giải phóng miền Nam với bảo vệ miền Bắc và thống nhất đất nước. Chủ trương này được đồng bào miền Nam đón nhận và nhiều nơi đã nổi dậy.",
+      "citation": "Lược theo Chiến tranh cách mạng Việt Nam 1945–1975 – Thắng lợi và bài học, NXB Chính trị quốc gia, 2000, tr. 146–147.",
+      "explanation": "Nghị quyết 15 nêu mục tiêu giải phóng miền Nam, bảo vệ miền Bắc và đáp ứng nguyện vọng quần chúng. Nghị quyết cho phép kết hợp đấu tranh chính trị với vũ trang, không quy định thực hiện song song như nhau trên cả ba vùng. Đây là tác động trực tiếp đối với Đồng khởi.",
+      "relatedEventId": "e18",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-II-02",
+      "type": "tf",
+      "number": 2,
+      "question": "Đọc thông tin và xác định từng nhận định đúng hay sai.",
+      "options": [
+        "Những thành tựu đạt được từ công cuộc Đổi mới của Đảng (1986 – nay) tạo cơ đồ, vị thế và uy tín, trở thành nền tảng vững chắc để thực hiện khát vọng phát triển đất nước trong kỉ nguyên mới.",
+        "Tư tưởng “lấy dân làm gốc” trong đường lối đổi mới của Đảng là sự kế thừa truyền thống quý báu của dân tộc Việt Nam.",
+        "Việc thực hiện đổi mới về tư duy kinh tế và đổi mới về chính trị (1986 – nay) đã giải phóng hoàn toàn sức dân, qua đó phát huy được mọi nguồn lực của nhân dân trong nền kinh tế thị trường.",
+        "Theo đoạn tư liệu trên, bên cạnh đổi mới về tư duy kinh tế, Đảng coi trọng đổi mới về chính trị."
+      ],
+      "answer": [
+        true,
+        true,
+        false,
+        true
+      ],
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần II · Câu 2",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "Đường lối Đổi mới kết hợp đổi mới tư duy kinh tế với đổi mới chính trị một cách tích cực, vững chắc. Dân chủ hóa, dựa vào nhân dân và đổi mới phương thức hoạt động của các đoàn thể là những nội dung được nhấn mạnh.",
+      "citation": "Lược theo Viện Sử học, Lịch sử Việt Nam, tập 15, NXB Khoa học xã hội, 2017, tr. 38.",
+      "explanation": "Đổi mới có thành tựu tạo nền tảng và kế thừa tư tưởng trọng dân. Đổi mới chính trị được coi trọng song song với đổi mới tư duy kinh tế. Khẳng định đã phát huy mọi nguồn lực là tuyệt đối hóa kết quả.",
+      "relatedEventId": "e23",
+      "periodId": "p4",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 10",
+        "CTST": "Lịch sử 12 · Bài 10",
+        "CD": "Lịch sử 12 · Bài 10"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-II-03",
+      "type": "tf",
+      "number": 3,
+      "question": "Đọc thông tin và xác định từng nhận định đúng hay sai.",
+      "options": [
+        "Những thành tựu ngoại giao trong những năm 1990 – 1995 chứng tỏ Việt Nam đã hoàn thành hội nhập quốc tế sâu rộng sau một quá trình phá thế bị bao vây, cô lập.",
+        "Theo bảng thông tin trên, vào những năm 90 của thế kỉ XX, trật tự thế giới mới đang hình thành.",
+        "Một trong những nguyên nhân cơ bản dẫn đến việc Mỹ và Liên Xô chấm dứt Chiến tranh lạnh là bị suy giảm thế mạnh do chạy đua vũ trang kéo dài.",
+        "Những biến động của quan hệ quốc tế trong những năm 90 của thế kỉ XX đã tác động đến việc hình thành và mở rộng thành viên của ASEAN."
+      ],
+      "answer": [
+        false,
+        true,
+        true,
+        false
+      ],
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần II · Câu 3",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "1970–1991 • Trật tự hai cực suy yếu rồi tan rã. Tháng 12/1989 • Mỹ và Liên Xô tuyên bố chấm dứt Chiến tranh lạnh. 1990–2000 • Liên Xô tan rã, trật tự mới đang hình thành. Hiệp định hòa bình về Campuchia được ký. Việt Nam bình thường hóa quan hệ với Trung Quốc và Mỹ, gia nhập ASEAN.",
+      "citation": "Tóm lược bảng thông tin ở phần II, câu 3, mã 0801.",
+      "explanation": "Hội nhập là quá trình tiếp diễn. Trật tự mới đang hình thành và chạy đua vũ trang đã làm hai siêu cường suy giảm thế mạnh. ASEAN ra đời năm 1967, trước các biến động thập niên 1990.",
+      "relatedEventId": "e27",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 3",
+        "CTST": "Lịch sử 12 · Bài 3",
+        "CD": "Lịch sử 12 · Bài 3"
+      },
+      "status": "active"
+    },
+    {
+      "id": "q25-II-04",
+      "type": "tf",
+      "number": 4,
+      "question": "Đọc thông tin và xác định từng nhận định đúng hay sai.",
+      "options": [
+        "Bước phát triển của đấu tranh ngoại giao Việt Nam trong 30 năm (1945 – 1975) xoay quanh những vấn đề cơ bản là chủ quyền quốc gia và thống nhất đất nước.",
+        "Các hiệp định được nhắc đến trong đoạn tư liệu trên là kết quả của quá trình đấu tranh ngoại giao gay gắt và đều được kí kết trong thời kì kháng chiến chống Mỹ, cứu nước.",
+        "Thực tiễn đấu tranh ngoại giao của Việt Nam trong 30 năm (1945 – 1975) đã chứng tỏ đường lối chính trị và đấu tranh ngoại giao đều phục tùng đấu tranh quân sự.",
+        "Đoạn tư liệu trên ghi nhận: Từ năm 1945 đến năm 1975, ngoại giao Việt Nam ghi đậm dấu ấn sâu sắc qua ba bản hiệp định: Hiệp định Pốt-xđam, Hiệp định Giơ-ne-vơ và Hiệp định Pa-ri."
+      ],
+      "answer": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "examYear": 2025,
+      "examCode": "0801",
+      "source": "TN THPT 2025 · Mã 0801 · Phần II · Câu 4",
+      "sourceUrl": "https://prepmoon.com/de-thi/lich-su/de-chinh-thuc-lich-su-2025-bo-gd-dt-ma-de-0801",
+      "passage": "Khi nước Việt Nam Dân chủ Cộng hòa ra đời, ngoại giao gặp nhiều khó khăn. Trong ba thập niên bảo vệ độc lập và thống nhất, các thắng lợi chính trị và quân sự gắn với Hiệp định Sơ bộ 1946, Hiệp định Genève 1954 và Hiệp định Paris 1973.",
+      "citation": "Lược theo Vũ Dương Ninh, Lịch sử quan hệ đối ngoại Việt Nam (1940–2020), NXB Chính trị quốc gia Sự thật, 2021, tr. 416.",
+      "explanation": "Chủ quyền và thống nhất là mục tiêu xuyên suốt. Hiệp định Sơ bộ có từ năm 1946, Genève năm 1954 và Paris năm 1973. Đấu tranh ngoại giao, chính trị và quân sự phối hợp với nhau, không có quan hệ lệ thuộc như ý c nêu.",
+      "relatedEventId": "e20",
+      "periodId": "p5",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 13",
+        "CTST": "Lịch sử 12 · Bài 13",
+        "CD": "Lịch sử 12 · Bài 12"
+      },
+      "status": "active"
+    },
+    {
+      "id": "qref-I-03",
+      "type": "mcq",
+      "number": 3,
+      "question": "Liên hợp quốc được thành lập (1945) có mục tiêu nào sau đây?",
+      "options": [
+        "Duy trì hoà bình và an ninh quốc tế.",
+        "Giải giáp quân đội phát xít.",
+        "Chấm dứt sự cạnh tranh trên thế giới.",
+        "Khắc phục hậu quả chiến tranh thế giới."
+      ],
+      "answer": 0,
+      "examYear": 2025,
+      "examCode": "Tham khảo",
+      "source": "Đề tham khảo từ năm 2025 · Bộ GD&ĐT · Phần I · Câu 3",
+      "sourceUrl": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html",
+      "passage": "",
+      "citation": "",
+      "explanation": "Điều 1 Hiến chương xác định ưu tiên duy trì hòa bình và an ninh quốc tế. Các nước vẫn cạnh tranh về kinh tế và nhiều lĩnh vực khác.",
+      "relatedEventId": "e02",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 1",
+        "CTST": "Lịch sử 12 · Bài 1",
+        "CD": "Lịch sử 12 · Bài 1"
+      },
+      "status": "active"
+    },
+    {
+      "id": "qref-I-04",
+      "type": "mcq",
+      "number": 4,
+      "question": "Hiệp hội các quốc gia Đông Nam Á được thành lập (1967) có mục đích nào sau đây?",
+      "options": [
+        "Tăng cường liên minh quân sự.",
+        "Xây dựng thể chế chính trị chung.",
+        "Xây dựng một nền văn hóa chung.",
+        "Thúc đẩy sự tăng trưởng kinh tế."
+      ],
+      "answer": 3,
+      "examYear": 2025,
+      "examCode": "Tham khảo",
+      "source": "Đề tham khảo từ năm 2025 · Bộ GD&ĐT · Phần I · Câu 4",
+      "sourceUrl": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html",
+      "passage": "",
+      "citation": "",
+      "explanation": "Tuyên bố Bangkok xác định mục tiêu tăng trưởng kinh tế, tiến bộ xã hội và phát triển văn hóa, tôn trọng sự đa dạng của các thành viên.",
+      "relatedEventId": "e04",
+      "periodId": "p2",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 4",
+        "CTST": "Lịch sử 12 · Bài 4",
+        "CD": "Lịch sử 12 · Bài 4"
+      },
+      "status": "active"
+    },
+    {
+      "id": "qref-I-05",
+      "type": "mcq",
+      "number": 5,
+      "question": "Cộng đồng ASEAN được thành lập (2015) dựa trên một trong những trụ cột nào sau đây?",
+      "options": [
+        "Cộng đồng Quân sự ASEAN.",
+        "Cộng đồng Kinh tế ASEAN.",
+        "Cộng đồng Khoa học ASEAN.",
+        "Cộng đồng Tư tưởng ASEAN."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "Tham khảo",
+      "source": "Đề tham khảo từ năm 2025 · Bộ GD&ĐT · Phần I · Câu 5",
+      "sourceUrl": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html",
+      "passage": "",
+      "citation": "",
+      "explanation": "Kinh tế là một trong ba trụ cột, cùng với Chính trị – An ninh và Văn hóa – Xã hội.",
+      "relatedEventId": "e06",
+      "periodId": "p2",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 5",
+        "CTST": "Lịch sử 12 · Bài 5",
+        "CD": "Lịch sử 12 · Bài 5"
+      },
+      "status": "active"
+    },
+    {
+      "id": "qref-I-23",
+      "type": "mcq",
+      "number": 23,
+      "question": "Những thành tựu của công cuộc Đổi mới ở Việt Nam (từ năm 1986) để lại bài học kinh nghiệm nào sau đây cho sự nghiệp xây dựng và bảo vệ Tổ quốc hiện nay?",
+      "options": [
+        "Xây dựng sức mạnh tổng hợp quốc gia, lấy ngoại giao làm trọng tâm.",
+        "Xây dựng sức mạnh nội lực làm nền tảng, kết hợp với sức mạnh ngoại lực.",
+        "Xác định ngoại lực là nền tảng để phát huy sức mạnh tổng hợp quốc gia.",
+        "Thiết lập quan hệ đối tác chiến lược với các nước trong Cộng đồng châu Âu."
+      ],
+      "answer": 1,
+      "examYear": 2025,
+      "examCode": "Tham khảo",
+      "source": "Đề tham khảo từ năm 2025 · Bộ GD&ĐT · Phần I · Câu 23",
+      "sourceUrl": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html",
+      "passage": "",
+      "citation": "",
+      "explanation": "Chủ động xây dựng nội lực và tận dụng điều kiện bên ngoài là bài học xuyên suốt. Nguồn lực bên ngoài không thay thế nội lực.",
+      "relatedEventId": "e37",
+      "periodId": "p4",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 11",
+        "CTST": "Lịch sử 12 · Bài 11",
+        "CD": "Lịch sử 12 · Bài 11"
+      },
+      "status": "active"
+    },
+    {
+      "id": "qref-II-01",
+      "type": "tf",
+      "number": 1,
+      "question": "Cho những thông tin trong bảng sau đây.",
+      "options": [
+        "Bảng thông tin trên thể hiện các sự kiện của Trật tự thế giới hai cực I-an-ta.",
+        "Mối quan hệ giữa Liên Xô và Mỹ chuyển từ đồng minh chiến lược sang cạnh tranh và đối đầu.",
+        "Sự thành lập Tổ chức Hiệp ước Bắc Đại Tây Dương và Tổ chức Hiệp ước Vác-sa-va thể hiện sự xói mòn của Trật tự thế giới hai cực I-an-ta.",
+        "Các cuộc chiến tranh cục bộ trong thập niên 50 của thế kỉ XX đã làm thay đổi thế và lực theo hướng có lợi cho Mỹ."
+      ],
+      "answer": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "examYear": 2025,
+      "examCode": "Tham khảo",
+      "source": "Đề tham khảo từ năm 2025 · Bộ GD&ĐT · Phần II · Câu 1",
+      "sourceUrl": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html",
+      "passage": "1945 • Hội nghị Ianta và Potsdam. 1947 • Mỹ phát động Chiến tranh lạnh chống Liên Xô. 1949 • Thành lập NATO. 1950 • Chiến tranh Triều Tiên bùng nổ, chiến tranh Đông Dương lan rộng. 1955 • Thành lập Tổ chức Hiệp ước Vác-sa-va.",
+      "citation": "Tóm lược bảng niên biểu của đề tham khảo, phần II, câu 1.",
+      "explanation": "Các sự kiện phản ánh sự hình thành và củng cố thế hai cực. Liên minh chống phát xít là liên minh thời chiến. Hai khối quân sự làm tăng đối đầu và các xung đột cục bộ không đồng loạt có lợi cho Mỹ.",
+      "relatedEventId": "e03",
+      "periodId": "p1",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 2",
+        "CTST": "Lịch sử 12 · Bài 2",
+        "CD": "Lịch sử 12 · Bài 2"
+      },
+      "status": "active"
+    },
+    {
+      "id": "qref-II-02",
+      "type": "tf",
+      "number": 2,
+      "question": "Cho đoạn tư liệu sau đây.",
+      "options": [
+        "Đoạn tư liệu trên đề cập đến nhiệm vụ cơ bản của cách mạng miền Nam Việt Nam trong cuộc kháng chiến chống Mỹ, cứu nước.",
+        "Nghị quyết 15 (1959) do Đảng Cộng sản Đông Dương đề ra, xác định nhiệm vụ cơ bản là tiếp tục cuộc cách mạng dân tộc dân chủ nhân dân ở miền Nam.",
+        "Trong cuộc kháng chiến chống Mỹ, cứu nước, cách mạng miền Nam Việt Nam góp phần thực hiện thắng lợi các nhiệm vụ chiến lược của cách mạng hai miền Nam – Bắc.",
+        "Nghị quyết 15 (1959) đã kế thừa quan điểm của Đảng Lao động Việt Nam về sử dụng bạo lực cách mạng sau khi Hiệp định Giơnevơ 1954 về Đông Dương được kí kết."
+      ],
+      "answer": [
+        true,
+        false,
+        true,
+        false
+      ],
+      "examYear": 2025,
+      "examCode": "Tham khảo",
+      "source": "Đề tham khảo từ năm 2025 · Bộ GD&ĐT · Phần II · Câu 2",
+      "sourceUrl": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html",
+      "passage": "Hội nghị Trung ương 15 xác định nhiệm vụ ở miền Nam là giải phóng khỏi sự thống trị của đế quốc và phong kiến, giành độc lập, giải quyết vấn đề ruộng đất và hướng tới nước Việt Nam thống nhất, dân chủ, giàu mạnh.",
+      "citation": "Lược theo Văn kiện Đảng toàn tập, tập 20 (1959), NXB Chính trị quốc gia, 2002, tr. 81.",
+      "explanation": "Nghị quyết xác định nhiệm vụ giải phóng miền Nam gắn với thống nhất đất nước. Năm 1959 tổ chức mang tên Đảng Lao động Việt Nam. Chủ trương sử dụng bạo lực cách mạng đánh dấu bước chuyển về phương pháp đấu tranh.",
+      "relatedEventId": "e18",
+      "periodId": "p3",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 8",
+        "CTST": "Lịch sử 12 · Bài 8",
+        "CD": "Lịch sử 12 · Bài 8"
+      },
+      "status": "active"
+    },
+    {
+      "id": "qref-II-03",
+      "type": "tf",
+      "number": 3,
+      "question": "Cho đoạn tư liệu sau đây.",
+      "options": [
+        "Trong quá trình hội nhập, Việt Nam từng bước vượt qua khủng hoảng kinh tế-xã hội, được xếp vào nhóm nước có thu nhập cao ở châu Á.",
+        "Cơ cấu kinh tế Việt Nam bước đầu dịch chuyển sang chiều sâu, tăng tỉ trọng ngành nông nghiệp.",
+        "Giai đoạn 2011 - 2020, nguồn vốn đầu tư trực tiếp nước ngoài (FDI) đóng vai trò quyết định đối với sự phát triển nền kinh tế Việt Nam.",
+        "Đoạn tư liệu trên đề cập đến một số thành tựu cơ bản của Việt Nam trong công cuộc Đổi mới, giai đoạn 2011 - 2020."
+      ],
+      "answer": [
+        false,
+        false,
+        false,
+        true
+      ],
+      "examYear": 2025,
+      "examCode": "Tham khảo",
+      "source": "Đề tham khảo từ năm 2025 · Bộ GD&ĐT · Phần II · Câu 3",
+      "sourceUrl": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html",
+      "passage": "Trong giai đoạn 2011–2020, quy mô, tiềm lực và sức cạnh tranh kinh tế Việt Nam tăng. Chất lượng tăng trưởng và hiệu quả sử dụng đầu vào được cải thiện, nền kinh tế mở hơn và thu hút đầu tư trực tiếp nước ngoài.",
+      "citation": "Lược theo Văn kiện Đại hội XIII, tập 1, NXB Chính trị quốc gia Sự thật, 2021, tr. 209–210.",
+      "explanation": "Văn kiện đánh giá kết quả 2011–2020, nhấn mạnh sự cải thiện năng lực cạnh tranh và chất lượng tăng trưởng. Tư liệu không khẳng định Việt Nam có thu nhập cao hay vốn FDI giữ vai trò quyết định.",
+      "relatedEventId": "e37",
+      "periodId": "p4",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 11",
+        "CTST": "Lịch sử 12 · Bài 11",
+        "CD": "Lịch sử 12 · Bài 11"
+      },
+      "status": "active"
+    },
+    {
+      "id": "qref-II-04",
+      "type": "tf",
+      "number": 4,
+      "question": "Cho đoạn tư liệu sau đây.",
+      "options": [
+        "Với việc gia nhập ASEAN, Việt Nam đã hoàn thành quá trình hội nhập khu vực và quốc tế.",
+        "Đoạn tư liệu trên đề cập đến ý nghĩa sự kiện Việt Nam gia nhập Hiệp hội các quốc gia Đông Nam Á.",
+        "Sự kiện Việt Nam gia nhập ASEAN mở đầu cho quá trình hòa giải giữa nhóm các nước sáng lập ASEAN và ba nước Đông Dương.",
+        "Việt Nam gia nhập ASEAN đã giải quyết được những bất đồng về chính trị và lợi ích kinh tế trong hợp tác nội khối ASEAN."
+      ],
+      "answer": [
+        false,
+        true,
+        false,
+        false
+      ],
+      "examYear": 2025,
+      "examCode": "Tham khảo",
+      "source": "Đề tham khảo từ năm 2025 · Bộ GD&ĐT · Phần II · Câu 4",
+      "sourceUrl": "https://vqa.moet.gov.vn/vi/news/tin-tuc-su-kien/de-thi-tham-khao-ky-thi-tot-nghiep-thpt-tu-nam-2025-159.html",
+      "passage": "Theo Vũ Khoan, gia nhập ASEAN mở ra giai đoạn mới trong quan hệ với láng giềng, tạo môi trường thuận lợi để Việt Nam hội nhập sâu hơn với thế giới và nâng cao vị thế quốc tế.",
+      "citation": "Lược theo Vũ Khoan, Việt Nam gia nhập ASEAN – Bậc thang đầu tiên của hội nhập, NXB Đại học Sư phạm, 2021, tr. 202.",
+      "explanation": "Gia nhập ASEAN là một bước tiến quan trọng của hội nhập. Hòa giải đã diễn ra từ trước năm 1995. Khác biệt về chính trị và lợi ích kinh tế vẫn cần được giải quyết bằng đối thoại.",
+      "relatedEventId": "e05",
+      "periodId": "p2",
+      "textbookRefs": {
+        "KNTT": "Lịch sử 12 · Bài 4",
+        "CTST": "Lịch sử 12 · Bài 4",
+        "CD": "Lịch sử 12 · Bài 4"
+      },
+      "status": "active"
+    }
+  ],
+  "quizResults": [
+    {
+      "id": "r1",
+      "userId": "u1",
+      "mode": "exam",
+      "score": 7.5,
+      "answers": {
+        "q25-I-01": 2,
+        "q25-I-02": 0,
+        "q25-I-03": 1,
+        "q25-I-04": 2,
+        "q25-I-05": 1,
+        "q25-I-06": 0,
+        "q25-I-07": 2,
+        "q25-I-08": 1,
+        "q25-I-09": 3,
+        "q25-I-10": 2,
+        "q25-I-11": 3,
+        "q25-I-12": 3,
+        "q25-I-13": 2,
+        "q25-I-14": 0,
+        "q25-I-15": 1,
+        "q25-I-16": 3,
+        "q25-I-17": 1,
+        "q25-I-18": 0,
+        "q25-I-19": 3,
+        "q25-I-20": 3,
+        "q25-I-21": 1,
+        "q25-I-22": 2,
+        "q25-I-23": 0,
+        "q25-I-24": 2,
+        "q25-II-01": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-02": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "q25-II-03": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-04": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "questionIds": [
+        "q25-I-01",
+        "q25-I-02",
+        "q25-I-03",
+        "q25-I-04",
+        "q25-I-05",
+        "q25-I-06",
+        "q25-I-07",
+        "q25-I-08",
+        "q25-I-09",
+        "q25-I-10",
+        "q25-I-11",
+        "q25-I-12",
+        "q25-I-13",
+        "q25-I-14",
+        "q25-I-15",
+        "q25-I-16",
+        "q25-I-17",
+        "q25-I-18",
+        "q25-I-19",
+        "q25-I-20",
+        "q25-I-21",
+        "q25-I-22",
+        "q25-I-23",
+        "q25-I-24",
+        "q25-II-01",
+        "q25-II-02",
+        "q25-II-03",
+        "q25-II-04"
+      ],
+      "createdAt": "2026-12-13T10:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "r2",
+      "userId": "u4",
+      "mode": "exam",
+      "score": 8.75,
+      "answers": {
+        "q25-I-01": 2,
+        "q25-I-02": 0,
+        "q25-I-03": 1,
+        "q25-I-04": 2,
+        "q25-I-05": 1,
+        "q25-I-06": 3,
+        "q25-I-07": 1,
+        "q25-I-08": 0,
+        "q25-I-09": 2,
+        "q25-I-10": 1,
+        "q25-I-11": 3,
+        "q25-I-12": 3,
+        "q25-I-13": 2,
+        "q25-I-14": 0,
+        "q25-I-15": 1,
+        "q25-I-16": 3,
+        "q25-I-17": 1,
+        "q25-I-18": 0,
+        "q25-I-19": 3,
+        "q25-I-20": 3,
+        "q25-I-21": 1,
+        "q25-I-22": 2,
+        "q25-I-23": 0,
+        "q25-I-24": 2,
+        "q25-II-01": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-02": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "q25-II-03": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-04": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "questionIds": [
+        "q25-I-01",
+        "q25-I-02",
+        "q25-I-03",
+        "q25-I-04",
+        "q25-I-05",
+        "q25-I-06",
+        "q25-I-07",
+        "q25-I-08",
+        "q25-I-09",
+        "q25-I-10",
+        "q25-I-11",
+        "q25-I-12",
+        "q25-I-13",
+        "q25-I-14",
+        "q25-I-15",
+        "q25-I-16",
+        "q25-I-17",
+        "q25-I-18",
+        "q25-I-19",
+        "q25-I-20",
+        "q25-I-21",
+        "q25-I-22",
+        "q25-I-23",
+        "q25-I-24",
+        "q25-II-01",
+        "q25-II-02",
+        "q25-II-03",
+        "q25-II-04"
+      ],
+      "createdAt": "2026-12-14T10:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "r3",
+      "userId": "u5",
+      "mode": "exam",
+      "score": 8.25,
+      "answers": {
+        "q25-I-01": 2,
+        "q25-I-02": 0,
+        "q25-I-03": 1,
+        "q25-I-04": 2,
+        "q25-I-05": 1,
+        "q25-I-06": 0,
+        "q25-I-07": 2,
+        "q25-I-08": 0,
+        "q25-I-09": 2,
+        "q25-I-10": 1,
+        "q25-I-11": 3,
+        "q25-I-12": 3,
+        "q25-I-13": 2,
+        "q25-I-14": 0,
+        "q25-I-15": 1,
+        "q25-I-16": 3,
+        "q25-I-17": 1,
+        "q25-I-18": 0,
+        "q25-I-19": 3,
+        "q25-I-20": 3,
+        "q25-I-21": 1,
+        "q25-I-22": 2,
+        "q25-I-23": 0,
+        "q25-I-24": 2,
+        "q25-II-01": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-02": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "q25-II-03": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-04": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "questionIds": [
+        "q25-I-01",
+        "q25-I-02",
+        "q25-I-03",
+        "q25-I-04",
+        "q25-I-05",
+        "q25-I-06",
+        "q25-I-07",
+        "q25-I-08",
+        "q25-I-09",
+        "q25-I-10",
+        "q25-I-11",
+        "q25-I-12",
+        "q25-I-13",
+        "q25-I-14",
+        "q25-I-15",
+        "q25-I-16",
+        "q25-I-17",
+        "q25-I-18",
+        "q25-I-19",
+        "q25-I-20",
+        "q25-I-21",
+        "q25-I-22",
+        "q25-I-23",
+        "q25-I-24",
+        "q25-II-01",
+        "q25-II-02",
+        "q25-II-03",
+        "q25-II-04"
+      ],
+      "createdAt": "2026-12-15T10:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "r4",
+      "userId": "u1",
+      "mode": "exam",
+      "score": 8.0,
+      "answers": {
+        "q25-I-01": 2,
+        "q25-I-02": 0,
+        "q25-I-03": 1,
+        "q25-I-04": 2,
+        "q25-I-05": 1,
+        "q25-I-06": 0,
+        "q25-I-07": 2,
+        "q25-I-08": 1,
+        "q25-I-09": 2,
+        "q25-I-10": 1,
+        "q25-I-11": 3,
+        "q25-I-12": 3,
+        "q25-I-13": 2,
+        "q25-I-14": 0,
+        "q25-I-15": 1,
+        "q25-I-16": 3,
+        "q25-I-17": 1,
+        "q25-I-18": 0,
+        "q25-I-19": 3,
+        "q25-I-20": 3,
+        "q25-I-21": 1,
+        "q25-I-22": 2,
+        "q25-I-23": 0,
+        "q25-I-24": 2,
+        "q25-II-01": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-02": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "q25-II-03": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-04": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "questionIds": [
+        "q25-I-01",
+        "q25-I-02",
+        "q25-I-03",
+        "q25-I-04",
+        "q25-I-05",
+        "q25-I-06",
+        "q25-I-07",
+        "q25-I-08",
+        "q25-I-09",
+        "q25-I-10",
+        "q25-I-11",
+        "q25-I-12",
+        "q25-I-13",
+        "q25-I-14",
+        "q25-I-15",
+        "q25-I-16",
+        "q25-I-17",
+        "q25-I-18",
+        "q25-I-19",
+        "q25-I-20",
+        "q25-I-21",
+        "q25-I-22",
+        "q25-I-23",
+        "q25-I-24",
+        "q25-II-01",
+        "q25-II-02",
+        "q25-II-03",
+        "q25-II-04"
+      ],
+      "createdAt": "2026-12-16T10:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "r5",
+      "userId": "u9",
+      "mode": "exam",
+      "score": 8.0,
+      "answers": {
+        "q25-I-01": 2,
+        "q25-I-02": 0,
+        "q25-I-03": 1,
+        "q25-I-04": 2,
+        "q25-I-05": 1,
+        "q25-I-06": 0,
+        "q25-I-07": 2,
+        "q25-I-08": 1,
+        "q25-I-09": 2,
+        "q25-I-10": 1,
+        "q25-I-11": 3,
+        "q25-I-12": 3,
+        "q25-I-13": 2,
+        "q25-I-14": 0,
+        "q25-I-15": 1,
+        "q25-I-16": 3,
+        "q25-I-17": 1,
+        "q25-I-18": 0,
+        "q25-I-19": 3,
+        "q25-I-20": 3,
+        "q25-I-21": 1,
+        "q25-I-22": 2,
+        "q25-I-23": 0,
+        "q25-I-24": 2,
+        "q25-II-01": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-02": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "q25-II-03": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-04": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "questionIds": [
+        "q25-I-01",
+        "q25-I-02",
+        "q25-I-03",
+        "q25-I-04",
+        "q25-I-05",
+        "q25-I-06",
+        "q25-I-07",
+        "q25-I-08",
+        "q25-I-09",
+        "q25-I-10",
+        "q25-I-11",
+        "q25-I-12",
+        "q25-I-13",
+        "q25-I-14",
+        "q25-I-15",
+        "q25-I-16",
+        "q25-I-17",
+        "q25-I-18",
+        "q25-I-19",
+        "q25-I-20",
+        "q25-I-21",
+        "q25-I-22",
+        "q25-I-23",
+        "q25-I-24",
+        "q25-II-01",
+        "q25-II-02",
+        "q25-II-03",
+        "q25-II-04"
+      ],
+      "createdAt": "2026-12-17T10:00:00.000Z",
+      "status": "active"
+    },
+    {
+      "id": "r6",
+      "userId": "u1",
+      "mode": "exam",
+      "score": 9.0,
+      "answers": {
+        "q25-I-01": 2,
+        "q25-I-02": 0,
+        "q25-I-03": 1,
+        "q25-I-04": 2,
+        "q25-I-05": 0,
+        "q25-I-06": 3,
+        "q25-I-07": 1,
+        "q25-I-08": 0,
+        "q25-I-09": 2,
+        "q25-I-10": 1,
+        "q25-I-11": 3,
+        "q25-I-12": 3,
+        "q25-I-13": 2,
+        "q25-I-14": 0,
+        "q25-I-15": 1,
+        "q25-I-16": 3,
+        "q25-I-17": 1,
+        "q25-I-18": 0,
+        "q25-I-19": 3,
+        "q25-I-20": 3,
+        "q25-I-21": 1,
+        "q25-I-22": 2,
+        "q25-I-23": 0,
+        "q25-I-24": 2,
+        "q25-II-01": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-02": [
+          true,
+          true,
+          false,
+          true
+        ],
+        "q25-II-03": [
+          false,
+          true,
+          true,
+          false
+        ],
+        "q25-II-04": [
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "questionIds": [
+        "q25-I-01",
+        "q25-I-02",
+        "q25-I-03",
+        "q25-I-04",
+        "q25-I-05",
+        "q25-I-06",
+        "q25-I-07",
+        "q25-I-08",
+        "q25-I-09",
+        "q25-I-10",
+        "q25-I-11",
+        "q25-I-12",
+        "q25-I-13",
+        "q25-I-14",
+        "q25-I-15",
+        "q25-I-16",
+        "q25-I-17",
+        "q25-I-18",
+        "q25-I-19",
+        "q25-I-20",
+        "q25-I-21",
+        "q25-I-22",
+        "q25-I-23",
+        "q25-I-24",
+        "q25-II-01",
+        "q25-II-02",
+        "q25-II-03",
+        "q25-II-04"
+      ],
+      "createdAt": "2026-12-18T10:00:00.000Z",
+      "status": "active"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a1",
+      "teacherId": "u2",
+      "className": "12A1",
+      "periodId": "p1",
+      "relatedEventId": "e01",
+      "title": "Từ Ianta đến trật tự đa cực",
+      "instructions": "Chọn hai quyết định tại Ianta và phân tích tác động của mỗi quyết định. Phân biệt kết thúc Chiến tranh lạnh năm 1989 với sự tan rã của trật tự hai cực năm 1991. Viết khoảng 150–250 từ và ghi nguồn đã dùng.",
+      "due": "2027-01-12",
+      "maxScore": 10,
+      "status": "active"
+    },
+    {
+      "id": "a2",
+      "teacherId": "u2",
+      "className": "12A1",
+      "periodId": "p2",
+      "relatedEventId": "e05",
+      "title": "Việt Nam trong ASEAN",
+      "instructions": "Lập luận vì sao gia nhập ASEAN là một bước ngoặt đối ngoại của Việt Nam. Dẫn hai mốc về quá trình mở rộng thành viên và phân tích một cơ hội, một thách thức. Viết khoảng 150–250 từ và ghi nguồn đã dùng.",
+      "due": "2027-01-08",
+      "maxScore": 10,
+      "status": "active"
+    },
+    {
+      "id": "a3",
+      "teacherId": "u2",
+      "className": "12A1",
+      "periodId": "p3",
+      "relatedEventId": "e16",
+      "title": "Điện Biên Phủ và bàn đàm phán Genève",
+      "instructions": "Phân tích quan hệ giữa chiến thắng quân sự và hoạt động ngoại giao năm 1954. Sử dụng ít nhất hai mốc thời gian, phân biệt giới tuyến quân sự tạm thời với biên giới quốc gia. Viết khoảng 150–250 từ và ghi nguồn đã dùng.",
+      "due": "2027-01-04",
+      "maxScore": 10,
+      "status": "active"
+    },
+    {
+      "id": "a4",
+      "teacherId": "u2",
+      "className": "12A1",
+      "periodId": "p4",
+      "relatedEventId": "e24",
+      "title": "Đổi mới từ góc nhìn người sản xuất",
+      "instructions": "So sánh cơ chế quản lý trước và sau Khoán 10. Dùng ví dụ về quyền chủ động của hộ nông dân để lý giải chuyển biến trong sản xuất lương thực. Viết khoảng 150–250 từ và ghi nguồn đã dùng.",
+      "due": "2027-01-15",
+      "maxScore": 10,
+      "status": "active"
+    },
+    {
+      "id": "a5",
+      "teacherId": "u2",
+      "className": "12A1",
+      "periodId": "p5",
+      "relatedEventId": "e20",
+      "title": "Ba hiệp định, một mục tiêu",
+      "instructions": "So sánh hoàn cảnh của Hiệp định Sơ bộ, Genève và Paris. Nêu một mục tiêu xuyên suốt và một điểm khác biệt về kết quả của từng hiệp định. Viết khoảng 150–250 từ và ghi nguồn đã dùng.",
+      "due": "2027-01-19",
+      "maxScore": 10,
+      "status": "active"
+    },
+    {
+      "id": "a6",
+      "teacherId": "u2",
+      "className": "12A1",
+      "periodId": "p6",
+      "relatedEventId": "e08",
+      "title": "Hành trình tìm đường cứu nước",
+      "instructions": "Từ ba mốc 1911, 1925 và 1930, làm rõ vai trò của Nguyễn Ái Quốc trong việc chuẩn bị tư tưởng và tổ chức cho cách mạng Việt Nam. Viết khoảng 150–250 từ và ghi nguồn đã dùng.",
+      "due": "2027-01-22",
+      "maxScore": 10,
+      "status": "active"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "s1",
+      "userId": "u1",
+      "assignmentId": "a1",
+      "text": "Hội nghị Ianta tạo khuôn khổ quan hệ quốc tế sau chiến tranh. Năm 1989, đối đầu Mỹ và Liên Xô chấm dứt. Đến năm 1991 Liên Xô tan rã và trật tự hai cực kết thúc.",
+      "score": 8.5,
+      "feedback": "Em phân biệt đúng hai mốc 1989 và 1991. Bổ sung quyết định liên quan tới Liên hợp quốc để bài đầy đủ hơn.",
+      "status": "graded",
+      "submittedAt": "2026-12-13T08:00:00.000Z"
+    },
+    {
+      "id": "s2",
+      "userId": "u1",
+      "assignmentId": "a6",
+      "text": "Nguyễn Tất Thành rời Bến Nhà Rồng năm 1911. Hành trình qua nhiều nước giúp Người tìm hướng đi cho cách mạng Việt Nam. Hội Việt Nam Cách mạng Thanh niên đào tạo cán bộ, chuẩn bị cho Hội nghị hợp nhất đầu năm 1930.",
+      "score": null,
+      "feedback": "",
+      "status": "submitted",
+      "submittedAt": "2026-12-14T08:00:00.000Z"
+    },
+    {
+      "id": "s3",
+      "userId": "u4",
+      "assignmentId": "a3",
+      "text": "Chiến thắng ngày 7/5/1954 làm thay đổi thế và lực của phía Việt Nam khi bước vào đàm phán. Các văn kiện tháng 7 định ra giới tuyến quân sự tạm thời.",
+      "score": null,
+      "feedback": "",
+      "status": "submitted",
+      "submittedAt": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "id": "s4",
+      "userId": "u5",
+      "assignmentId": "a2",
+      "text": "Việt Nam gia nhập ASEAN năm 1995, Lào và Myanmar gia nhập năm 1997. Việc mở rộng giúp tăng hợp tác thương mại song cũng đặt ra yêu cầu nâng cao năng lực cạnh tranh.",
+      "score": 9,
+      "feedback": "Mốc chính xác, cần nêu thêm vai trò Campuchia năm 1999.",
+      "status": "graded",
+      "submittedAt": "2026-12-16T08:00:00.000Z"
+    },
+    {
+      "id": "s5",
+      "userId": "u4",
+      "assignmentId": "a5",
+      "text": "Các hiệp định góp phần giữ vững độc lập, tạo điều kiện cho quá trình thống nhất. Mỗi giai đoạn tương ứng với một tương quan lực lượng.",
+      "score": 8,
+      "feedback": "Bổ sung hoàn cảnh cụ thể của năm 1946.",
+      "status": "graded",
+      "submittedAt": "2026-12-17T08:00:00.000Z"
+    },
+    {
+      "id": "s6",
+      "userId": "u9",
+      "assignmentId": "a4",
+      "text": "Khoán 10 giúp hộ gia đình chủ động tổ chức lao động và hưởng lợi ích gắn với hiệu quả sản xuất.",
+      "score": null,
+      "feedback": "",
+      "status": "submitted",
+      "submittedAt": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "id": "s7",
+      "userId": "u9",
+      "assignmentId": "a1",
+      "text": "Các cuộc gặp cấp cao thúc đẩy hòa hoãn Đông – Tây. Sau năm 1991, các trung tâm kinh tế mới phát triển.",
+      "score": 7.5,
+      "feedback": "Cần nêu đủ bối cảnh năm 1945.",
+      "status": "graded",
+      "submittedAt": "2026-12-19T08:00:00.000Z"
+    },
+    {
+      "id": "s8",
+      "userId": "u5",
+      "assignmentId": "a6",
+      "text": "Năm 1925, Nguyễn Ái Quốc mở các lớp đào tạo và thành lập Hội Việt Nam Cách mạng Thanh niên tại Quảng Châu.",
+      "score": null,
+      "feedback": "",
+      "status": "submitted",
+      "submittedAt": "2026-12-20T08:00:00.000Z"
+    }
+  ]
+}

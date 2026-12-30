@@ -1,0 +1,28 @@
+/* Bố cục bảng điều khiển và công cụ dùng chung */
+.dash-grid {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  gap: 26px;
+}
+.panel h2 { font-size: clamp(22px, 1.8vw, 28px); }
+.task { color: var(--ink); }
+.task:hover { text-decoration: none; }
+#ai-text { min-height: 168px; }
+.preserve { white-space: pre-line; }
+.record-form textarea { min-height: 106px; }
+#tool .table-wrap th:last-child { min-width: 228px; }
+#tabs { gap: 8px; }
+
+/* Điều chỉnh theo chiều rộng màn hình */
+@media (max-width: 1020px) {
+  .dash-grid { grid-template-columns: 1fr; }
+  .chart { max-height: 330px; }
+}
+@media (max-width: 760px) {
+  .dash-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 680px) {
+  #tool .table-wrap th:last-child { min-width: 124px; }
+  #tabs button { font-size: 13px; padding: 7px 12px; }
+}

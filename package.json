@@ -1,0 +1,21 @@
+{
+  "name": "cse122-timeline-teamsukingaynay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BTL-09 • Sử Ký Ngày Nay – học lịch sử qua tư liệu",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8000 --bind 127.0.0.1",
+    "api": "json-server --watch db.json --port 3001 --host 127.0.0.1",
+    "check": "node tests/check.mjs && node tests/scoring.mjs",
+    "qa": "node tests/browser.mjs",
+    "qa:scroll": "node tests/scroll.mjs",
+    "qa:interaction": "node tests/interaction.mjs",
+    "test": "npm run check && npm run qa && npm run journeys",
+    "journeys": "node tests/journeys.mjs"
+  },
+  "devDependencies": {
+    "json-server": "0.17.4",
+    "playwright": "^1.56.1"
+  }
+}

@@ -1,0 +1,12 @@
+Sử Ký Số · Sử Ký Ngày Nay · VJZUD4
+
+Nhóm chưa cung cấp URL tệp Figma. Giao diện được thiết kế trực tiếp bằng HTML và CSS. Các liên kết dưới đây trỏ tới sản phẩm và tài liệu có thể kiểm tra.
+
+Bản chạy
+https://haducmanh25122007-cloud.github.io/cse122-timeline-teamSuKiNgayNay/
+
+Hệ thống thiết kế
+https://github.com/haducmanh25122007-cloud/cse122-timeline-teamSuKiNgayNay/blob/main/design/design-system.md
+
+Ảnh tham chiếu cho frame desktop 1440 × 960 và mobile 390 × 844
+https://github.com/haducmanh25122007-cloud/cse122-timeline-teamSuKiNgayNay/tree/main/design/mockups

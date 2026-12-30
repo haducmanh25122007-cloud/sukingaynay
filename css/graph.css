@@ -1,0 +1,91 @@
+/* Điều khiển và đồ thị SVG cho học sinh và giáo viên */
+.graph-tools { padding-bottom: 14px; }
+.graph-tools output { width: 48px; text-align: center; font-size: 13px; }
+.diagram {
+  overflow: auto;
+  position: relative;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  min-height: 270px;
+  max-height: 480px;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  overscroll-behavior: contain;
+  scrollbar-color: var(--sub) var(--muted);
+  scrollbar-width: thin;
+  background-color: color-mix(in srgb, var(--paper) 80%, var(--card));
+  background-image: radial-gradient(
+    color-mix(in srgb, var(--sub) 23%, transparent) 0.85px,
+    transparent 1px
+  );
+  background-size: 20px 20px;
+  border-radius: 16px;
+}
+.diagram:active { cursor: grabbing; }
+.diagram svg {
+  display: block;
+  max-width: none;
+  flex: none;
+  margin: auto;
+  overflow: visible;
+}
+.diagram text {
+  fill: var(--ink);
+  font: 500 14px var(--sans);
+  text-anchor: middle;
+  pointer-events: none;
+}
+.edge path { fill: none; stroke: var(--bronze); stroke-width: 2.5; }
+.edge rect { stroke: var(--line); fill: var(--card); }
+.edge text { font-size: 12px; fill: var(--ink); }
+.vertex { cursor: pointer; }
+.vertex rect {
+  fill: var(--card);
+  stroke: var(--line);
+  stroke-width: 2;
+  transition:
+    fill 0.2s,
+    stroke 0.2s;
+}
+.vertex .year {
+  fill: var(--accent);
+  font: 700 21px var(--serif);
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 19px;
+}
+.vertex:hover rect,
+.vertex:focus-visible rect { stroke: var(--bronze); stroke-width: 3; }
+.vertex[aria-pressed='true'] rect { fill: var(--jade); stroke: var(--jade); }
+.vertex[aria-pressed='true'] text { fill: white; }
+.vertex[aria-pressed='true'] .year { fill: #fff7da; }
+.dim,
+.muted-edge { opacity: 0.46; }
+.relation {
+  display: grid;
+  width: 100%;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  gap: 22px;
+  text-align: left;
+  border-radius: 6px;
+}
+.relation[aria-pressed='true'] strong,
+.relation:hover strong { color: var(--accent); }
+.relation .serif { font-size: 22px; font-family: var(--sans); letter-spacing: -0.04em; }
+#graph-work .filters > .field:first-child { flex: 2 1 310px; }
+:is(.vertex, .edge) { transition: opacity 0.25s; }
+.relation[aria-pressed='true'] { background: var(--muted); padding-inline: 16px; border-radius: 14px; }
+
+/* Điều chỉnh theo chiều rộng màn hình */
+@media (max-width: 680px) {
+  #graph-work .filters > .field { flex: 1 1 100%; }
+  .graph-tools { gap: 8px; }
+  .graph-tools .cluster:first-child { align-items: start; }
+  .graph-tools .cluster:first-child small { flex: 1 1 150px; }
+  .relation { grid-template-columns: auto 1fr; gap: 10px 15px; }
+  .relation .tag { grid-column: 2; justify-self: start; }
+  .diagram { max-height: 375px; }
+  .relation[aria-pressed='true'] { padding-inline: 9px; }
+}

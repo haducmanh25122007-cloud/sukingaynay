@@ -1,0 +1,42 @@
+/* Màu sắc, kiểu chữ và kích thước dùng chung */
+@import url('./fonts.css');
+:root {
+  color-scheme: light;
+  --paper: #f5f7f3;
+  --muted: #e7efeb;
+  --card: #fff;
+  --ink: #112f2c;
+  --sub: #4b625e;
+  --line: #d6e2dd;
+  --jade: #086258;
+  --gold: #ffd27c;
+  --night: #092d2b;
+  --success: #176a4e;
+  --warning: #965415;
+  --error: #ad353b;
+  --accent: #075f56;
+  --bronze: #93601b;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'Be Vietnam Pro', system-ui, sans-serif;
+  --radius: 20px;
+  --shadow: 0 12px 35px #154a4009, 0 2px 6px #12382f05;
+  --content: 1344px;
+  --gutter: clamp(24px, 6.25vw, 128px);
+  --ease: cubic-bezier(0.22, 0.72, 0.23, 1);
+}
+
+/* Giao diện tối */
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --paper: #081c1c;
+  --muted: #193936;
+  --card: #102a29;
+  --ink: #eff6f1;
+  --sub: #b0c9c3;
+  --line: #2b4946;
+  --jade: #107468;
+  --error: #a3333b;
+  --accent: #87dfc8;
+  --bronze: #ffd27c;
+  --shadow: 0 14px 38px #0002;
+}

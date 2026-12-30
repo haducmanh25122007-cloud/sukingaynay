@@ -1,0 +1,11 @@
+node_modules/
+.env*
+*.log
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+playwright-report/
+test-results/
+__pycache__/
+*.tmp

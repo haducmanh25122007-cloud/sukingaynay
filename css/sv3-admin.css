@@ -1,0 +1,85 @@
+/* Quản trị và các trang tài khoản */
+[data-page='admin-dashboard'] .title-row { --cover: url('../assets/exhibit/dinh-doc-lap-strip.webp'); }
+[data-page='admin-user-management'] .title-row { --cover: url('../assets/exhibit/city-strip.webp'); }
+[data-page='admin-config'] .title-row { --cover: url('../assets/exhibit/un-strip.webp'); }
+[data-page='notifications'] .title-row { --cover: url('../assets/exhibit/sea-strip.webp'); }
+[data-page='profile'] .title-row { --cover: url('../assets/exhibit/temple-strip.webp'); }
+[data-page='settings'] .title-row { --cover: url('../assets/exhibit/harbour-strip.webp'); }
+.quick { gap: 11px; }
+.quick .button {
+  justify-content: start;
+  padding: 10px 14px;
+  gap: 13px;
+  font-weight: 500;
+  border-radius: 15px;
+}
+.quick .icon {
+  color: var(--accent);
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  border-radius: 11px;
+  background: var(--muted);
+}
+.quick .button:nth-child(even) .icon {
+  color: var(--bronze);
+  background: color-mix(in srgb, var(--gold) 21%, var(--card));
+}
+.or {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  color: var(--sub);
+  font-size: 13px;
+}
+.or::after,
+.or::before {
+  content: '';
+  background: var(--line);
+  height: 1px;
+  flex: 1;
+}
+.narrow { max-width: 884px; }
+.narrow .panel + .panel { margin-top: 22px; }
+.narrow h2 { font-size: 25px; }
+.mail { color: var(--ink); }
+.mail:hover { text-decoration: none; }
+.fault {
+  margin-block: clamp(26px, 5vw, 74px);
+  border-radius: 28px;
+  padding: clamp(36px, 6vw, 104px) 24px;
+  place-content: center;
+  color: white;
+  background:
+    linear-gradient(110deg, #042d2bde, #0a322ebf),
+    url('../assets/exhibit/gate.webp') center 38% / cover;
+}
+.fault h1 { color: #fffdf4; font-size: clamp(32px, 3.5vw, 48px); }
+.fault .sub { color: #ecf4ef; }
+.fault-number {
+  color: var(--gold);
+  font: 600 clamp(78px, 11vw, 157px) / 1.2 var(--serif);
+  letter-spacing: -0.045em;
+}
+
+/* Bảng quyền truy cập và cấu hình sách */
+#book-setup label { cursor: pointer; }
+[data-page='admin-user-management'] td small { overflow-wrap: anywhere; }
+
+/* Điều chỉnh theo chiều rộng màn hình */
+@media (max-width: 730px) {
+  .auth-box .quick { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
+  .quick .button {
+    padding: 9px 10px;
+    gap: 8px;
+    font-size: 13px;
+    text-align: left;
+  }
+  .quick .icon { width: 30px; height: 30px; padding: 6px; }
+  .fault { padding-inline: 18px; margin-block: 22px; }
+  .fault .actions { justify-content: center; }
+}
+@media (max-width: 364px) {
+  .auth-box .quick .button { font-size: 12px; gap: 6px; padding: 9px 7px; }
+  .quick .icon { width: 26px; height: 26px; padding: 4px; }
+}
